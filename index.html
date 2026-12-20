@@ -274,12 +274,12 @@
       <!-- NEW: Dedicated Leadership / Founder Section -->
       <div id="leadership" class="mt-12 rounded-2xl border border-slate-700/80 bg-slate-900/95 p-6 text-white shadow-xl sm:p-8 lg:p-10">
         <div class="flex flex-col items-center gap-7 md:flex-row md:items-center md:gap-9">
-          <!-- Portrait Frame with Batik (Default) / Suit Toggle & Inline Batik Fallback -->
-          <div class="flex shrink-0 flex-col items-center gap-3">
+          <!-- Portrait Frame with Batik Default & Inline Batik Fallback -->
+          <div class="flex shrink-0 flex-col items-center">
             <div class="relative aspect-[4/5] w-44 overflow-hidden rounded-2xl border-2 border-teal-400/40 bg-slate-950 shadow-lg sm:w-48">
               <img
                 id="director-portrait-img"
-                src="./assets/director-batik.jpg"
+                src="./assets/director-batik.jpeg"
                 alt="Purwanto, S.Kom., M.Kom. — Founder &amp; Director of PT Juwan Kreasi Teknologi"
                 class="h-full w-full object-cover object-top"
               />
@@ -302,11 +302,6 @@
                 </svg>
                 <span class="text-[10px] font-semibold uppercase tracking-widest text-teal-300">PW • Batik Fallback</span>
               </div>
-            </div>
-
-            <div class="inline-flex rounded-xl border border-white/15 bg-slate-950/90 p-1" role="group" aria-label="Director photo attire toggle">
-              <button type="button" data-attire-btn="batik" class="attire-btn rounded-lg bg-gradient-to-r from-[#1D4ED8] to-[#0D9488] px-3 py-1 text-[11px] font-bold text-white transition">Batik</button>
-              <button type="button" data-attire-btn="suit" class="attire-btn rounded-lg px-3 py-1 text-[11px] font-bold text-slate-300 transition hover:text-white">Suit</button>
             </div>
           </div>
 
@@ -504,7 +499,7 @@
 
       <div class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-slate-800 pt-6 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
         <p class="inline-flex flex-wrap items-center justify-center gap-2 sm:justify-start">
-          <span>&copy; 2026 PT Juwan Kreasi Teknologi (JuwanTech). All Rights Reserved. | Version 1.0</span>
+          <span>&copy; 2026 Purwanto. All Rights Reserved. | Version 1.0 &bull; PT Juwan Kreasi Teknologi (JuwanTech)</span>
           <!-- Subtle Hidden Admin Trigger (Click lock icon or press Ctrl+Shift+A) -->
           <button id="hidden-admin-trigger" type="button" title="Admin" aria-label="Admin Access" class="inline-flex items-center text-slate-700 transition-colors hover:text-slate-500 focus:outline-none">
             <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
@@ -521,7 +516,8 @@
   </div>
 
   <!-- FLOATING ADMIN MODE BADGE -->
-  <div id="admin-floating-bar" class="fixed bottom-5 left-5 z-40 hidden items-center gap-2 rounded-2xl border border-teal-500/40 bg-[#0F172A]/95 px-3.5 py-2.5 text-xs text-white shadow-2xl backdrop-blur-md">
+  <div id="admin-floating-bar" class="fixed bottom-5 left-5 z-40 hidden items-center gap-2.5 rounded-2xl border border-teal-500/40 bg-[#0F172A]/95 px-3.5 py-2 text-xs text-white shadow-2xl backdrop-blur-md">
+    <img id="admin-floating-avatar" src="./assets/director.jpeg" alt="Admin Suit Portrait" class="h-8 w-8 rounded-xl border border-teal-400/40 object-cover object-top" />
     <span class="flex items-center gap-1.5 font-semibold text-teal-300">
       <span class="h-2 w-2 animate-pulse rounded-full bg-teal-400"></span>
       <span id="admin-mode-label">Admin Mode</span>
@@ -570,9 +566,12 @@
   <div id="cms-drawer-overlay" class="fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm">
     <div class="ml-auto flex h-full w-full max-w-2xl flex-col bg-white shadow-2xl">
       <div class="flex items-center justify-between border-b border-slate-200 bg-[#0F172A] px-5 py-4 text-white">
-        <div>
-          <h3 class="font-display text-lg font-bold">JuwanTech Live CMS</h3>
-          <p id="cms-editing-lang-hint" class="text-xs text-teal-300">Editing language: EN</p>
+        <div class="flex items-center gap-3">
+          <img id="cms-admin-avatar" src="./assets/director.jpeg" alt="Purwanto — Admin Suit Portrait" class="h-11 w-11 rounded-xl border border-teal-400/40 object-cover object-top" />
+          <div>
+            <h3 class="font-display text-lg font-bold">JuwanTech Live CMS</h3>
+            <p id="cms-editing-lang-hint" class="text-xs text-teal-300">Editing language: EN &bull; Purwanto, S.Kom., M.Kom.</p>
+          </div>
         </div>
         <button id="btn-close-cms" type="button" aria-label="Close CMS" class="rounded-lg p-2 text-slate-300 hover:bg-slate-800 hover:text-white">
           <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
@@ -647,6 +646,31 @@
 
         <!-- Tab 4: Admin Settings -->
         <div id="cms-tab-pengaturan" class="cms-tab-panel hidden space-y-5">
+          <div class="space-y-4 rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h4 class="font-display text-sm font-bold text-slate-900">Director Portrait Controls</h4>
+              <button id="btn-apply-suit-public" type="button" class="rounded-lg border border-teal-300 bg-teal-50 px-3 py-1 text-xs font-semibold text-[#0D9488] transition hover:bg-teal-100">
+                Use Suit Portrait for Public
+              </button>
+            </div>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div class="space-y-2">
+                <label for="edit-portrait-public" class="block text-xs font-semibold text-slate-700">Public Portrait URL</label>
+                <input id="edit-portrait-public" type="text" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs focus:border-[#1D4ED8] focus:outline-none" />
+                <div class="aspect-[4/5] w-28 overflow-hidden rounded-xl border border-slate-200 bg-slate-900">
+                  <img id="preview-portrait-public" src="./assets/director-batik.jpeg" alt="Public portrait preview" class="h-full w-full object-cover object-top" />
+                </div>
+              </div>
+              <div class="space-y-2">
+                <label for="edit-portrait-suit" class="block text-xs font-semibold text-slate-700">Admin Suit Portrait URL</label>
+                <input id="edit-portrait-suit" type="text" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs focus:border-[#1D4ED8] focus:outline-none" />
+                <div class="aspect-[4/5] w-28 overflow-hidden rounded-xl border border-slate-200 bg-slate-900">
+                  <img id="preview-portrait-suit" src="./assets/director.jpeg" alt="Admin suit portrait preview" class="h-full w-full object-cover object-top" />
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="space-y-3 rounded-2xl border border-slate-200 bg-slate-50 p-4">
             <h4 class="font-display text-sm font-bold text-slate-900">Change Admin Credentials</h4>
             <div>
@@ -857,7 +881,9 @@
       shared: {
         contactWa: '',
         contactEmail: 'pungpurwanto3@gmail.com',
-        contactAddress: 'Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kabupaten Bekasi, Jawa Barat'
+        contactAddress: 'Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kabupaten Bekasi, Jawa Barat',
+        publicPortrait: './assets/director-batik.jpeg',
+        adminSuitPortrait: './assets/director.jpeg'
       },
       en: {
         heroEyebrow: 'PT JUWAN KREASI TEKNOLOGI • Integrated with JuwanStudio & JuwanLab',
@@ -1007,39 +1033,30 @@
     let currentLang = savedLang === 'id' ? 'id' : 'en';
     let cmsStore = getCmsData();
     let currentFilter = 'all';
-    let currentAttire = 'batik';
     let draftPackages = [];
-
-    const DIRECTOR_PHOTOS = {
-      batik: './assets/director-batik.jpg',
-      suit: './assets/director-suit.jpg'
-    };
 
     const directorImg = document.getElementById('director-portrait-img');
     const directorFallback = document.getElementById('director-portrait-fallback');
 
-    function applyDirectorPhoto(attire) {
-      currentAttire = attire === 'suit' ? 'suit' : 'batik';
-      document.querySelectorAll('.attire-btn').forEach((btn) => {
-        const active = btn.dataset.attireBtn === currentAttire;
-        btn.className = active
-          ? 'attire-btn rounded-lg bg-gradient-to-r from-[#1D4ED8] to-[#0D9488] px-3 py-1 text-[11px] font-bold text-white transition'
-          : 'attire-btn rounded-lg px-3 py-1 text-[11px] font-bold text-slate-300 transition hover:text-white';
-      });
+    function applyDirectorPortraits() {
+      const publicUrl = (cmsStore.shared && cmsStore.shared.publicPortrait) || './assets/director-batik.jpeg';
+      const suitUrl = (cmsStore.shared && cmsStore.shared.adminSuitPortrait) || './assets/director.jpeg';
+
       directorFallback.classList.add('hidden');
       directorFallback.classList.remove('flex');
       directorImg.classList.remove('hidden');
-      directorImg.src = DIRECTOR_PHOTOS[currentAttire];
+      directorImg.src = publicUrl;
+
+      const floatingAvatar = document.getElementById('admin-floating-avatar');
+      const cmsAvatar = document.getElementById('cms-admin-avatar');
+      if (floatingAvatar) floatingAvatar.src = suitUrl;
+      if (cmsAvatar) cmsAvatar.src = suitUrl;
     }
 
     directorImg.addEventListener('error', () => {
       directorImg.classList.add('hidden');
       directorFallback.classList.remove('hidden');
       directorFallback.classList.add('flex');
-    });
-
-    document.querySelectorAll('.attire-btn').forEach((btn) => {
-      btn.addEventListener('click', () => applyDirectorPhoto(btn.dataset.attireBtn));
     });
 
     // Mobile Menu
@@ -1150,6 +1167,7 @@
       });
 
       document.getElementById('cms-contact-address').textContent = shared.contactAddress;
+      applyDirectorPortraits();
       const emailEl = document.getElementById('cms-contact-email');
       emailEl.textContent = shared.contactEmail;
       emailEl.href = `mailto:${shared.contactEmail}`;
@@ -1403,7 +1421,10 @@
     function openCmsDrawer() {
       const data = cmsStore[currentLang];
       const shared = cmsStore.shared;
-      document.getElementById('cms-editing-lang-hint').textContent = `Editing language: ${currentLang.toUpperCase()} (toggle ID | EN in header for the other language)`;
+      const publicUrl = shared.publicPortrait || './assets/director-batik.jpeg';
+      const suitUrl = shared.adminSuitPortrait || './assets/director.jpeg';
+
+      document.getElementById('cms-editing-lang-hint').textContent = `Editing language: ${currentLang.toUpperCase()} • Purwanto, S.Kom., M.Kom.`;
       document.getElementById('edit-hero-eyebrow').value = data.heroEyebrow;
       document.getElementById('edit-hero-headline').value = data.heroHeadline;
       document.getElementById('edit-hero-subheadline').value = data.heroSubheadline;
@@ -1413,6 +1434,10 @@
       document.getElementById('edit-contact-wa').value = shared.contactWa || '';
       document.getElementById('edit-contact-email').value = shared.contactEmail;
       document.getElementById('edit-contact-address').value = shared.contactAddress;
+      document.getElementById('edit-portrait-public').value = publicUrl;
+      document.getElementById('edit-portrait-suit').value = suitUrl;
+      document.getElementById('preview-portrait-public').src = publicUrl;
+      document.getElementById('preview-portrait-suit').src = suitUrl;
       document.getElementById('edit-footer-tagline').value = data.footerTagline;
       document.getElementById('edit-admin-user').value = getAuthData().username;
       document.getElementById('edit-admin-pass').value = '';
@@ -1420,6 +1445,24 @@
       renderPackagesEditor();
       cmsOverlay.classList.remove('hidden');
     }
+
+    const editPortraitPublic = document.getElementById('edit-portrait-public');
+    const editPortraitSuit = document.getElementById('edit-portrait-suit');
+    const previewPortraitPublic = document.getElementById('preview-portrait-public');
+    const previewPortraitSuit = document.getElementById('preview-portrait-suit');
+
+    editPortraitPublic.addEventListener('input', () => {
+      previewPortraitPublic.src = editPortraitPublic.value.trim() || './assets/director-batik.jpeg';
+    });
+    editPortraitSuit.addEventListener('input', () => {
+      previewPortraitSuit.src = editPortraitSuit.value.trim() || './assets/director.jpeg';
+    });
+    document.getElementById('btn-apply-suit-public').addEventListener('click', () => {
+      const suitVal = editPortraitSuit.value.trim() || './assets/director.jpeg';
+      editPortraitPublic.value = suitVal;
+      previewPortraitPublic.src = suitVal;
+      showToast('Applied suit portrait URL to Public Portrait input.');
+    });
 
     function renderPackagesEditor() {
       const container = document.getElementById('cms-packages-editor');
@@ -1505,7 +1548,9 @@
       cmsStore.shared = {
         contactWa: document.getElementById('edit-contact-wa').value.trim(),
         contactEmail: document.getElementById('edit-contact-email').value.trim() || DEFAULT_CMS.shared.contactEmail,
-        contactAddress: document.getElementById('edit-contact-address').value.trim() || DEFAULT_CMS.shared.contactAddress
+        contactAddress: document.getElementById('edit-contact-address').value.trim() || DEFAULT_CMS.shared.contactAddress,
+        publicPortrait: document.getElementById('edit-portrait-public').value.trim() || './assets/director-batik.jpeg',
+        adminSuitPortrait: document.getElementById('edit-portrait-suit').value.trim() || './assets/director.jpeg'
       };
       cmsStore[currentLang] = {
         heroEyebrow: document.getElementById('edit-hero-eyebrow').value.trim() || DEFAULT_CMS[currentLang].heroEyebrow,
@@ -1606,7 +1651,6 @@
     });
 
     // Init
-    applyDirectorPhoto('batik');
     renderAll();
     updateFloatingBar();
   </script>
