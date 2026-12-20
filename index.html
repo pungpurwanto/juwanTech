@@ -602,23 +602,29 @@
             </div>
             <button id="btn-save-credentials" type="button" class="rounded-xl bg-[#0F172A] px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800">Save Credentials</button>
           </div>
-
-          <div class="space-y-3 rounded-2xl border border-slate-200 bg-slate-50 p-4">
-            <h4 class="font-display text-sm font-bold text-slate-900">Export / Import JSON Backup</h4>
+          <div class="flex flex-wrap items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h4 class="font-display text-sm font-bold text-slate-900">Export / Import / Embed Config</h4>
             <div class="flex flex-wrap gap-2">
               <button id="btn-export-json" type="button" class="rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-100">Export JSON</button>
               <label class="cursor-pointer rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-100">
                 Import JSON
                 <input id="input-import-json" type="file" accept=".json,application/json" class="hidden" />
               </label>
+              <button id="btn-copy-config" type="button" class="rounded-xl border border-blue-300 bg-blue-50 px-4 py-2 text-xs font-semibold text-[#1D4ED8] transition hover:bg-blue-100">Copy index-ready Config</button>
             </div>
           </div>
 
           <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-rose-200 bg-rose-50/70 p-4">
-            <div>
-              <h4 class="font-display text-sm font-bold text-rose-900">Reset &amp; Logout</h4>
-              <p class="text-xs text-rose-700">Restore default content or end the admin session.</p>
-            </div>
+      <div class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-slate-800 pt-6 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
+        <p class="inline-flex flex-wrap items-center justify-center gap-2 sm:justify-start">
+          <span>&copy; 2026 Purwanto. All Rights Reserved. | Version 1.0 &bull; PT Juwan Kreasi Teknologi (JuwanTech)</span>
+          <!-- Subtle Hidden Admin Trigger (Click lock icon or press Ctrl+Shift+A) -->
+          <button id="hidden-admin-trigger" type="button" title="Admin" aria-label="Admin Access" class="inline-flex items-center text-slate-700 transition-colors hover:text-slate-500 focus:outline-none">
+            <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+          </button>
+        </p>
+        <p>Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kab. Bekasi</p>
+      </div>
             <div class="flex gap-2">
               <button id="btn-reset-cms" type="button" class="rounded-xl border border-rose-300 bg-white px-3.5 py-2 text-xs font-semibold text-rose-700 transition hover:bg-rose-100">Reset Default</button>
               <button id="btn-cms-logout" type="button" class="rounded-xl bg-rose-600 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-rose-700">Logout</button>
@@ -1451,6 +1457,33 @@
       a.click();
       URL.revokeObjectURL(url);
       showToast('JSON backup exported.');
+    });
+
+    document.getElementById('btn-copy-config').addEventListener('click', () => {
+      const snippet = `const DEFAULT_CMS = ${JSON.stringify(cmsStore, null, 2)};`;
+      let copied = false;
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = snippet;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        copied = document.execCommand('copy');
+        document.body.removeChild(ta);
+      } catch (err) {
+        copied = false;
+      }
+      if (copied) {
+        showToast('Copied index-ready DEFAULT_CMS config.');
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(snippet)
+          .then(() => showToast('Copied index-ready DEFAULT_CMS config.'))
+          .catch(() => showToast('Unable to copy automatically. Use Export JSON.'));
+      } else {
+        showToast('Unable to copy automatically. Use Export JSON.');
+      }
     });
 
     document.getElementById('input-import-json').addEventListener('change', (e) => {
