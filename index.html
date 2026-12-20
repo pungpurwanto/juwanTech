@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JuwanTech — PT Juwan Kreasi Teknologi | Visual, Motion &amp; Digital Systems</title>
-  <meta name="description" content="PT Juwan Kreasi Teknologi (JuwanTech) — Solusi terpadu DKV, UI/UX, Motion Design (KBLI Utama 74100), Web/App Development, Data Science, Tata Kelola &amp; Keamanan Sistem." />
+  <meta name="description" content="PT Juwan Kreasi Teknologi (JuwanTech) — Indonesian PT Perorangan (UMK) delivering UX/UI, motion design, video editing, photography (Main KBLI 74100), web/app development, databases, data science, IT governance &amp; audit, networking, system security, and IoT integration." />
 
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -50,7 +50,7 @@
       background: radial-gradient(circle, rgba(13, 148, 136, 0.25) 0%, rgba(15, 23, 42, 0) 70%);
     }
     .glass-dark {
-      background: rgba(15, 23, 42, 0.72);
+      background: rgba(15, 23, 42, 0.74);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border: 1px solid rgba(255, 255, 255, 0.12);
@@ -65,11 +65,10 @@
   <header class="fixed top-0 left-0 right-0 z-40 border-b border-white/10 bg-[#0F172A]/90 backdrop-blur-md">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="flex h-20 items-center justify-between gap-4">
-        <!-- Custom Inline SVG Logo: JuwanTech -->
-        <a href="#beranda" class="group flex items-center gap-3 focus:outline-none">
+        <!-- Custom Inline SVG Logo: Shield + Dynamic Motion Curve -->
+        <a href="#home" class="group flex items-center gap-3 focus:outline-none">
           <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-[#1D4ED8] to-[#0D9488] p-[1.5px] shadow-lg shadow-blue-900/40 transition-transform group-hover:scale-105">
             <div class="flex h-full w-full items-center justify-center rounded-[10px] bg-slate-950">
-              <!-- Geometric Shield (Security & Systems) + Dynamic Curve (Creativity & Motion) -->
               <svg class="h-6 w-6" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="JuwanTech Logo">
                 <defs>
                   <linearGradient id="jtLogoGrad" x1="4" y1="3" x2="32" y2="33" gradientUnits="userSpaceOnUse">
@@ -78,7 +77,7 @@
                   </linearGradient>
                 </defs>
                 <path d="M18 3L6 8V16.8C6 24.1 11.1 30.8 18 33C24.9 30.8 30 24.1 30 16.8V8L18 3Z" stroke="url(#jtLogoGrad)" stroke-width="2.4" stroke-linejoin="round" />
-                <path d="M11 21.5C13.8 16 17 13 24.5 11.5C21.5 15.5 19.5 18.5 17.5 24.5C16.2 21.2 14.1 20.5 11 21.5Z" fill="url(#jtLogoGrad)" />
+                <path d="M10.5 22C13.8 16.2 17.2 12.8 25.2 11.2C21.8 15.6 19.6 18.8 17.6 25C16.2 21.4 14 20.6 10.5 22Z" fill="url(#jtLogoGrad)" />
               </svg>
             </div>
           </div>
@@ -94,25 +93,25 @@
 
         <!-- Desktop Navigation -->
         <nav class="hidden items-center gap-6 lg:flex">
-          <a href="#profil" data-i18n="nav_about" class="text-sm font-medium text-slate-200 transition hover:text-teal-400">Tentang</a>
-          <a href="#paket" data-i18n="nav_services" class="text-sm font-medium text-slate-200 transition hover:text-teal-400">Layanan</a>
+          <a href="#profile" data-i18n="nav_about" class="text-sm font-medium text-slate-200 transition hover:text-teal-400">About</a>
+          <a href="#packages" data-i18n="nav_services" class="text-sm font-medium text-slate-200 transition hover:text-teal-400">Services</a>
           <a href="#kbli" data-i18n="nav_kbli" class="text-sm font-medium text-slate-200 transition hover:text-teal-400">KBLI</a>
-          <a href="#kontak" data-i18n="nav_contact" class="text-sm font-medium text-slate-200 transition hover:text-teal-400">Kontak</a>
+          <a href="#contact" data-i18n="nav_contact" class="text-sm font-medium text-slate-200 transition hover:text-teal-400">Contact</a>
         </nav>
 
-        <!-- Right Controls: ID | EN Switcher + CTA -->
+        <!-- Desktop Right Controls: ID | EN Switcher + CTA -->
         <div class="hidden items-center gap-3 md:flex">
           <div class="inline-flex items-center rounded-full border border-white/15 bg-slate-900/80 p-1" role="group" aria-label="Language switcher">
             <button type="button" data-lang-btn="id" class="lang-btn rounded-full px-3 py-1 text-xs font-bold transition">ID</button>
             <button type="button" data-lang-btn="en" class="lang-btn rounded-full px-3 py-1 text-xs font-bold transition">EN</button>
           </div>
-          <a href="#kontak" data-i18n="nav_cta" class="inline-flex items-center justify-center rounded-xl bg-[#1D4ED8] px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/40 transition hover:bg-blue-600">
-            Diskusi Proyek
+          <a href="#contact" data-i18n="nav_cta" class="inline-flex items-center justify-center rounded-xl bg-[#1D4ED8] px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/40 transition hover:bg-blue-600">
+            Start a Project
           </a>
         </div>
 
-        <!-- Mobile Menu Button -->
-        <button id="mobile-menu-btn" type="button" aria-label="Menu" class="rounded-xl p-2.5 text-slate-200 transition hover:bg-white/10 lg:hidden">
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle menu" class="rounded-xl p-2.5 text-slate-200 transition hover:bg-white/10 lg:hidden">
           <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
@@ -123,20 +122,20 @@
     <!-- Mobile Drawer -->
     <div id="mobile-menu" class="hidden border-t border-white/10 bg-[#0F172A] px-4 pt-3 pb-6 shadow-2xl lg:hidden">
       <div class="mb-3 flex items-center justify-between rounded-xl border border-white/10 bg-slate-900/60 px-3.5 py-2.5">
-        <span data-i18n="mobile_lang_label" class="text-xs font-semibold text-slate-300">Bahasa / Language</span>
+        <span data-i18n="mobile_lang_label" class="text-xs font-semibold text-slate-300">Language / Bahasa</span>
         <div class="inline-flex items-center rounded-full border border-white/15 bg-slate-950 p-0.5">
           <button type="button" data-lang-btn="id" class="lang-btn rounded-full px-3 py-1 text-xs font-bold transition">ID</button>
           <button type="button" data-lang-btn="en" class="lang-btn rounded-full px-3 py-1 text-xs font-bold transition">EN</button>
         </div>
       </div>
       <div class="space-y-1">
-        <a href="#profil" data-i18n="nav_about" class="mobile-link block rounded-xl px-4 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10">Tentang</a>
-        <a href="#paket" data-i18n="nav_services" class="mobile-link block rounded-xl px-4 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10">Layanan</a>
+        <a href="#profile" data-i18n="nav_about" class="mobile-link block rounded-xl px-4 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10">About</a>
+        <a href="#packages" data-i18n="nav_services" class="mobile-link block rounded-xl px-4 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10">Services</a>
         <a href="#kbli" data-i18n="nav_kbli" class="mobile-link block rounded-xl px-4 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10">KBLI</a>
-        <a href="#kontak" data-i18n="nav_contact" class="mobile-link block rounded-xl px-4 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10">Kontak</a>
+        <a href="#contact" data-i18n="nav_contact" class="mobile-link block rounded-xl px-4 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10">Contact</a>
       </div>
-      <a href="#kontak" data-i18n="hero_cta_primary" class="mobile-link mt-4 block w-full rounded-xl bg-gradient-to-r from-[#1D4ED8] to-[#0D9488] px-4 py-3 text-center text-sm font-semibold text-white">
-        Ajukan Diskusi Proyek
+      <a href="#contact" data-i18n="hero_cta_primary" class="mobile-link mt-4 block w-full rounded-xl bg-gradient-to-r from-[#1D4ED8] to-[#0D9488] px-4 py-3 text-center text-sm font-semibold text-white">
+        Start a Project Discussion
       </a>
     </div>
   </header>
@@ -144,7 +143,7 @@
   <!-- =========================================================
        2. DARK HERO SECTION (#0F172A)
   ========================================================== -->
-  <section id="beranda" class="relative overflow-hidden bg-[#0F172A] pt-32 pb-20 text-white lg:pt-40 lg:pb-28">
+  <section id="home" class="relative overflow-hidden bg-[#0F172A] pt-32 pb-20 text-white lg:pt-40 lg:pb-28">
     <div class="hero-glow-blue pointer-events-none absolute -top-24 -left-24 h-[460px] w-[460px] rounded-full"></div>
     <div class="hero-glow-teal pointer-events-none absolute right-0 bottom-0 h-[440px] w-[440px] rounded-full"></div>
 
@@ -153,26 +152,26 @@
         <div class="lg:col-span-7">
           <div class="inline-flex items-center gap-2 rounded-full border border-teal-400/30 bg-teal-500/10 px-4 py-1.5 text-[11px] font-bold tracking-wider text-teal-300 sm:text-xs">
             <span class="h-2 w-2 animate-pulse rounded-full bg-teal-400"></span>
-            <span id="cms-hero-eyebrow">PT JUWAN KREASI TEKNOLOGI &bull; KBLI UTAMA 74100</span>
+            <span id="cms-hero-eyebrow">PT JUWAN KREASI TEKNOLOGI &bull; MAIN KBLI 74100</span>
           </div>
 
-          <!-- Selective Color-Gradient Hero Headline -->
+          <!-- Selective Color-Gradient Hero Headline (EN & ID) -->
           <h1 id="cms-hero-headline" class="mt-6 font-display text-3xl font-extrabold leading-[1.15] tracking-tight sm:text-5xl lg:text-[52px]">
-            <span class="text-white">Identitas Visual Tajam,</span>
-            <span class="bg-gradient-to-r from-blue-400 to-teal-300 bg-clip-text text-transparent">Konten Gerak Hidup,</span>
-            <span class="text-slate-300">dan</span>
-            <span class="text-teal-300">Sistem Digital yang Aman</span>
+            <span class="text-white">Sharp Visual Identity,</span>
+            <span class="bg-gradient-to-r from-blue-400 to-teal-300 bg-clip-text text-transparent">Living Motion,</span>
+            <span class="text-slate-300">and</span>
+            <span class="text-teal-300">Secure Digital Systems</span>
           </h1>
 
           <p id="cms-hero-subheadline" class="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg"></p>
 
           <div class="mt-8 flex flex-col gap-3.5 sm:flex-row">
-            <a href="#kontak" class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-7 py-3.5 text-sm font-semibold text-white shadow-xl shadow-blue-900/50 transition hover:bg-blue-600 sm:text-base">
-              <span data-i18n="hero_cta_primary">Ajukan Diskusi Proyek</span>
+            <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-7 py-3.5 text-sm font-semibold text-white shadow-xl shadow-blue-900/50 transition hover:bg-blue-600 sm:text-base">
+              <span data-i18n="hero_cta_primary">Start a Project Discussion</span>
               <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </a>
-            <a href="#paket" data-i18n="hero_cta_secondary" class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-white/10 sm:text-base">
-              Lihat Paket Layanan
+            <a href="#packages" data-i18n="hero_cta_secondary" class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-white/10 sm:text-base">
+              Explore Service Packages
             </a>
           </div>
         </div>
@@ -186,27 +185,27 @@
                 <span class="h-2.5 w-2.5 rounded-full bg-amber-400"></span>
                 <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
               </div>
-              <span data-i18n="card_eco_title" class="text-xs font-medium text-slate-400">Ekosistem 3 Pilar JuwanTech</span>
+              <span data-i18n="card_eco_title" class="text-xs font-medium text-slate-400">JuwanTech 3-Pillar Ecosystem</span>
             </div>
 
             <div class="grid grid-cols-2 gap-3.5">
               <div class="rounded-2xl border border-white/10 bg-slate-900/80 p-4">
-                <p data-i18n="card_kbli_label" class="text-[11px] font-semibold uppercase tracking-wider text-teal-400">KBLI Utama</p>
+                <p data-i18n="card_kbli_label" class="text-[11px] font-semibold uppercase tracking-wider text-teal-400">Main KBLI</p>
                 <p class="mt-1 font-display text-2xl font-extrabold text-white">74100</p>
-                <p data-i18n="card_kbli_sub" class="mt-0.5 text-xs text-slate-400">Desain Khusus</p>
+                <p data-i18n="card_kbli_sub" class="mt-0.5 text-xs text-slate-400">Specialized Design</p>
               </div>
               <div class="rounded-2xl border border-white/10 bg-slate-900/80 p-4">
-                <p data-i18n="card_studio_label" class="text-[11px] font-semibold uppercase tracking-wider text-blue-400">Pilar 1</p>
+                <p data-i18n="card_studio_label" class="text-[11px] font-semibold uppercase tracking-wider text-blue-400">Pillar 1</p>
                 <p class="mt-1 font-display text-base font-bold text-white">Juwan Studio</p>
-                <p data-i18n="card_studio_sub" class="mt-0.5 text-xs text-slate-400">UX/UI, Motion &amp; Foto</p>
+                <p data-i18n="card_studio_sub" class="mt-0.5 text-xs text-slate-400">UX/UI, Motion &amp; Photo</p>
               </div>
               <div class="rounded-2xl border border-white/10 bg-slate-900/80 p-4">
-                <p data-i18n="card_lab_label" class="text-[11px] font-semibold uppercase tracking-wider text-blue-400">Pilar 2</p>
+                <p data-i18n="card_lab_label" class="text-[11px] font-semibold uppercase tracking-wider text-blue-400">Pillar 2</p>
                 <p class="mt-1 font-display text-base font-bold text-white">Juwan Lab</p>
                 <p data-i18n="card_lab_sub" class="mt-0.5 text-xs text-slate-400">Web/App, DB &amp; Data</p>
               </div>
               <div class="rounded-2xl border border-white/10 bg-slate-900/80 p-4">
-                <p data-i18n="card_adv_label" class="text-[11px] font-semibold uppercase tracking-wider text-teal-400">Pilar 3</p>
+                <p data-i18n="card_adv_label" class="text-[11px] font-semibold uppercase tracking-wider text-teal-400">Pillar 3</p>
                 <p class="mt-1 font-display text-sm font-bold text-white">Advisory &amp; Infra</p>
                 <p data-i18n="card_adv_sub" class="mt-0.5 text-xs text-slate-400">Audit, Security &amp; IoT</p>
               </div>
@@ -214,8 +213,8 @@
 
             <div class="mt-4 flex items-center justify-between gap-3 rounded-2xl border border-blue-500/20 bg-gradient-to-r from-blue-900/40 to-teal-900/40 p-4">
               <div>
-                <p data-i18n="card_comp_label" class="text-[11px] font-medium text-slate-300">Kompetensi Lintas Disiplin</p>
-                <p class="mt-0.5 text-xs font-semibold text-white sm:text-sm">DKV &bull; Software &bull; Data &bull; Security &amp; IoT</p>
+                <p data-i18n="card_comp_label" class="text-[11px] font-medium text-slate-300">Cross-Disciplinary Capabilities</p>
+                <p class="mt-0.5 text-xs font-semibold text-white sm:text-sm">UX/UI &bull; Motion &bull; Data &bull; Security &amp; IoT</p>
               </div>
               <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-400/30 bg-teal-500/20 text-teal-300">
                 <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
@@ -230,13 +229,13 @@
   <!-- =========================================================
        3. COMPANY PROFILE, VISION & MISSION
   ========================================================== -->
-  <section id="profil" class="border-b border-slate-200 bg-white py-20 lg:py-24">
+  <section id="profile" class="border-b border-slate-200 bg-white py-20 lg:py-24">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="grid gap-12 lg:grid-cols-12">
         <div class="lg:col-span-5">
-          <span data-i18n="about_eyebrow" class="inline-flex rounded-full bg-blue-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Profil Perusahaan</span>
+          <span data-i18n="about_eyebrow" class="inline-flex rounded-full bg-blue-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Company Profile</span>
           <h2 data-i18n="about_title" class="mt-4 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-            Menyatukan Kreativitas Visual dengan Keandalan Sistem
+            Uniting Visual Creativity with System Reliability
           </h2>
           <div id="cms-about-container" class="mt-4 space-y-3 text-sm leading-relaxed text-slate-600 sm:text-base"></div>
 
@@ -244,18 +243,18 @@
             <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#0F172A] font-display text-base font-bold text-teal-400">PW</div>
             <div>
               <p class="font-display text-sm font-bold text-slate-900 sm:text-base">Purwanto, S.Kom., M.Kom.</p>
-              <p data-i18n="director_role" class="text-xs text-slate-500 sm:text-sm">Pendiri / Direktur Tunggal &bull; PT Juwan Kreasi Teknologi</p>
+              <p data-i18n="director_role" class="text-xs text-slate-500 sm:text-sm">Founder / Sole Director &bull; PT Juwan Kreasi Teknologi</p>
             </div>
           </div>
         </div>
 
-        <div id="visi-misi" class="space-y-6 lg:col-span-7">
+        <div id="vision-mission" class="space-y-6 lg:col-span-7">
           <div class="rounded-3xl bg-gradient-to-br from-[#0F172A] to-slate-800 p-6 text-white shadow-xl sm:p-8">
             <div class="flex items-center gap-3">
               <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-teal-500/20 text-teal-300">
                 <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
               </span>
-              <h3 data-i18n="vision_title" class="font-display text-xl font-bold">Visi Kami</h3>
+              <h3 data-i18n="vision_title" class="font-display text-xl font-bold">Our Vision</h3>
             </div>
             <p id="cms-visi" class="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base"></p>
           </div>
@@ -265,7 +264,7 @@
               <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-100 text-[#1D4ED8]">
                 <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" /></svg>
               </span>
-              <h3 data-i18n="mission_title" class="font-display text-xl font-bold text-slate-900">Misi Kami</h3>
+              <h3 data-i18n="mission_title" class="font-display text-xl font-bold text-slate-900">Our Mission</h3>
             </div>
             <ul id="cms-misi-list" class="mt-4 space-y-3 text-sm text-slate-600 sm:text-[15px]"></ul>
           </div>
@@ -275,48 +274,46 @@
   </section>
 
   <!-- =========================================================
-       4. 3-PILLAR SERVICES & PACKAGES (INTERACTIVE FILTERS)
+       4. 3-PILLAR ECOSYSTEM & PACKAGES (INTERACTIVE FILTERS)
   ========================================================== -->
-  <section id="paket" class="py-20 lg:py-24">
+  <section id="packages" class="py-20 lg:py-24">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="text-center">
-        <span data-i18n="svc_eyebrow" class="inline-flex rounded-full bg-teal-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0D9488]">Ekosistem Layanan</span>
+        <span data-i18n="svc_eyebrow" class="inline-flex rounded-full bg-teal-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0D9488]">Service Ecosystem</span>
         <h2 data-i18n="svc_title" class="mt-3 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-          3 Pilar Kompetensi &amp; Paket Terpadu
+          3 Competency Pillars &amp; Integrated Package
         </h2>
         <p data-i18n="svc_sub" class="mx-auto mt-3 max-w-2xl text-sm text-slate-600 sm:text-base"></p>
 
         <!-- Interactive Filter Tabs -->
         <div class="mt-8 inline-flex flex-wrap justify-center gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-sm">
-          <button type="button" data-filter="all" data-i18n="filter_all" class="filter-btn rounded-xl bg-[#0F172A] px-4 py-2 text-xs font-semibold text-white transition sm:text-sm">Semua</button>
+          <button type="button" data-filter="all" data-i18n="filter_all" class="filter-btn rounded-xl bg-[#0F172A] px-4 py-2 text-xs font-semibold text-white transition sm:text-sm">All</button>
           <button type="button" data-filter="studio" data-i18n="filter_studio" class="filter-btn rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 sm:text-sm">Juwan Studio</button>
           <button type="button" data-filter="lab" data-i18n="filter_lab" class="filter-btn rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 sm:text-sm">Juwan Lab</button>
           <button type="button" data-filter="advisory" data-i18n="filter_advisory" class="filter-btn rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 sm:text-sm">Advisory &amp; Infra</button>
-          <button type="button" data-filter="terpadu" data-i18n="filter_integrated" class="filter-btn rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 sm:text-sm">Terpadu</button>
+          <button type="button" data-filter="terpadu" data-i18n="filter_integrated" class="filter-btn rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 sm:text-sm">Integrated</button>
         </div>
       </div>
 
       <div id="packages-grid" class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4"></div>
 
-      <!-- Scope & Governance Note for UMK Clarity -->
+      <!-- Scope & UMK Governance Note -->
       <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-5 text-xs leading-relaxed text-slate-600 sm:text-sm">
-        <p class="font-semibold text-slate-900" data-i18n="scope_note_title">Catatan Ruang Lingkup &amp; Tata Kelola UMK:</p>
-        <p class="mt-1" data-i18n="scope_note_body">
-          Layanan <strong>tata kelola &amp; audit TI</strong> diposisikan sebagai <em>IT governance &amp; risk review</em> / <em>readiness review</em> (advisory). Aktivitas <strong>fotografi komersial</strong>, <strong>jaringan (network)</strong>, serta <strong>integrasi IoT</strong> dijalankan secara bertahap atau melalui kemitraan teknis sesuai penyesuaian KBLI di OSS RBA.
-        </p>
+        <p class="font-semibold text-slate-900" data-i18n="scope_note_title">Scope &amp; UMK Governance Note:</p>
+        <p class="mt-1" data-i18n="scope_note_body"></p>
       </div>
     </div>
   </section>
 
   <!-- =========================================================
-       5. UPDATED KBLI MAPPING TABLE
+       5. KBLI MAPPING TABLE
   ========================================================== -->
   <section id="kbli" class="border-y border-slate-200 bg-white py-20 lg:py-24">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
-        <span data-i18n="kbli_eyebrow" class="inline-flex rounded-full bg-blue-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Legalitas &amp; KBLI</span>
+        <span data-i18n="kbli_eyebrow" class="inline-flex rounded-full bg-blue-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Legality &amp; KBLI</span>
         <h2 data-i18n="kbli_title" class="mt-3 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-          Pemetaan Bidang Usaha (OSS RBA)
+          Business Field Mapping (OSS RBA)
         </h2>
         <p data-i18n="kbli_sub" class="mt-2 text-sm text-slate-600 sm:text-base"></p>
       </div>
@@ -327,9 +324,9 @@
             <thead class="bg-[#0F172A] text-white">
               <tr>
                 <th data-i18n="th_status" class="px-5 py-4 font-display font-semibold">Status</th>
-                <th data-i18n="th_code" class="px-5 py-4 font-display font-semibold">Kode KBLI</th>
-                <th data-i18n="th_field" class="px-5 py-4 font-display font-semibold">Bidang Kegiatan</th>
-                <th data-i18n="th_scope" class="px-5 py-4 font-display font-semibold">Cakupan Layanan &amp; Catatan</th>
+                <th data-i18n="th_code" class="px-5 py-4 font-display font-semibold">KBLI Code</th>
+                <th data-i18n="th_field" class="px-5 py-4 font-display font-semibold">Activity Field</th>
+                <th data-i18n="th_scope" class="px-5 py-4 font-display font-semibold">Service Scope &amp; Notes</th>
               </tr>
             </thead>
             <tbody id="kbli-tbody" class="divide-y divide-slate-200 bg-white"></tbody>
@@ -342,13 +339,13 @@
   <!-- =========================================================
        6. CONTACT & PROJECT INQUIRY FORM
   ========================================================== -->
-  <section id="kontak" class="py-20 lg:py-24">
+  <section id="contact" class="py-20 lg:py-24">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="grid gap-12 lg:grid-cols-12">
         <div class="lg:col-span-5">
-          <span data-i18n="contact_eyebrow" class="inline-flex rounded-full bg-teal-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0D9488]">Hubungi Kami</span>
+          <span data-i18n="contact_eyebrow" class="inline-flex rounded-full bg-teal-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0D9488]">Contact Us</span>
           <h2 data-i18n="contact_title" class="mt-3 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-            Siap Memulai Proyek Digital Anda?
+            Ready to Start Your Digital Project?
           </h2>
           <p data-i18n="contact_sub" class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base"></p>
 
@@ -358,7 +355,7 @@
                 <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
               </span>
               <div>
-                <p data-i18n="label_address" class="text-xs font-semibold uppercase tracking-wide text-slate-500">Alamat Operasional</p>
+                <p data-i18n="label_address" class="text-xs font-semibold uppercase tracking-wide text-slate-500">Operational Address</p>
                 <p id="cms-contact-address" class="mt-0.5 text-sm font-medium text-slate-800"></p>
               </div>
             </div>
@@ -368,7 +365,7 @@
                 <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
               </span>
               <div>
-                <p data-i18n="label_email" class="text-xs font-semibold uppercase tracking-wide text-slate-500">Email Resmi</p>
+                <p data-i18n="label_email" class="text-xs font-semibold uppercase tracking-wide text-slate-500">Official Email</p>
                 <a id="cms-contact-email" href="mailto:pungpurwanto3@gmail.com" class="mt-0.5 block text-sm font-semibold text-[#1D4ED8] hover:underline">pungpurwanto3@gmail.com</a>
               </div>
             </div>
@@ -377,34 +374,34 @@
 
         <div class="lg:col-span-7">
           <form id="inquiry-form" class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-            <h3 data-i18n="form_title" class="font-display text-xl font-bold text-slate-900">Formulir Diskusi Proyek</h3>
+            <h3 data-i18n="form_title" class="font-display text-xl font-bold text-slate-900">Project Inquiry Form</h3>
             <div class="mt-5 grid gap-4 sm:grid-cols-2">
               <div>
-                <label for="nama" data-i18n="form_name" class="block text-xs font-semibold text-slate-700">Nama Lengkap</label>
+                <label for="nama" data-i18n="form_name" class="block text-xs font-semibold text-slate-700">Full Name</label>
                 <input id="nama" type="text" required class="mt-1.5 w-full rounded-xl border border-slate-300 bg-[#F8FAFC] px-4 py-2.5 text-sm focus:border-[#1D4ED8] focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
               </div>
               <div>
-                <label for="instansi" data-i18n="form_org" class="block text-xs font-semibold text-slate-700">Instansi / Usaha (Opsional)</label>
+                <label for="instansi" data-i18n="form_org" class="block text-xs font-semibold text-slate-700">Organization / Business (Optional)</label>
                 <input id="instansi" type="text" class="mt-1.5 w-full rounded-xl border border-slate-300 bg-[#F8FAFC] px-4 py-2.5 text-sm focus:border-[#1D4ED8] focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
               </div>
             </div>
 
             <div class="mt-4">
-              <label for="paket-select" data-i18n="form_pkg" class="block text-xs font-semibold text-slate-700">Pilih Paket / Pilar Layanan</label>
+              <label for="paket-select" data-i18n="form_pkg" class="block text-xs font-semibold text-slate-700">Select Package / Service Pillar</label>
               <select id="paket-select" class="mt-1.5 w-full rounded-xl border border-slate-300 bg-[#F8FAFC] px-4 py-2.5 text-sm focus:border-[#1D4ED8] focus:outline-none focus:ring-2 focus:ring-blue-500/20"></select>
             </div>
 
             <div class="mt-4">
-              <label for="pesan" data-i18n="form_msg" class="block text-xs font-semibold text-slate-700">Ringkasan Kebutuhan</label>
+              <label for="pesan" data-i18n="form_msg" class="block text-xs font-semibold text-slate-700">Project Summary</label>
               <textarea id="pesan" rows="4" required class="mt-1.5 w-full rounded-xl border border-slate-300 bg-[#F8FAFC] px-4 py-2.5 text-sm focus:border-[#1D4ED8] focus:outline-none focus:ring-2 focus:ring-blue-500/20"></textarea>
             </div>
 
             <div class="mt-6 flex flex-col gap-3 sm:flex-row">
               <button id="btn-wa" type="button" data-i18n="btn_wa" class="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#0D9488] px-5 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-teal-700">
-                Kirim via WhatsApp
+                Send via WhatsApp
               </button>
               <button type="submit" data-i18n="btn_email" class="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-5 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-blue-700">
-                Kirim via Email
+                Send via Email
               </button>
             </div>
           </form>
@@ -425,24 +422,24 @@
             <span class="rounded-full border border-white/15 bg-white/5 px-2.5 py-0.5 text-[11px] font-medium text-slate-300">PT Perorangan</span>
           </div>
           <p id="cms-footer-tagline" class="mt-3 max-w-lg text-sm leading-relaxed text-slate-400"></p>
-          <p class="mt-3 text-xs text-slate-400"><span data-i18n="footer_pic">Penanggung Jawab</span>: <strong class="text-slate-200">Purwanto, S.Kom., M.Kom.</strong></p>
+          <p class="mt-3 text-xs text-slate-400"><span data-i18n="footer_pic">Responsible Person</span>: <strong class="text-slate-200">Purwanto, S.Kom., M.Kom.</strong></p>
         </div>
 
         <div class="md:col-span-3">
-          <h4 data-i18n="footer_nav" class="font-display text-sm font-bold text-white">Navigasi</h4>
+          <h4 data-i18n="footer_nav" class="font-display text-sm font-bold text-white">Navigation</h4>
           <ul class="mt-3 space-y-2 text-sm text-slate-400">
-            <li><a href="#profil" data-i18n="nav_about" class="transition hover:text-teal-300">Tentang</a></li>
-            <li><a href="#paket" data-i18n="nav_services" class="transition hover:text-teal-300">Layanan</a></li>
+            <li><a href="#profile" data-i18n="nav_about" class="transition hover:text-teal-300">About</a></li>
+            <li><a href="#packages" data-i18n="nav_services" class="transition hover:text-teal-300">Services</a></li>
             <li><a href="#kbli" data-i18n="nav_kbli" class="transition hover:text-teal-300">KBLI</a></li>
-            <li><a href="#kontak" data-i18n="nav_contact" class="transition hover:text-teal-300">Kontak</a></li>
+            <li><a href="#contact" data-i18n="nav_contact" class="transition hover:text-teal-300">Contact</a></li>
           </ul>
         </div>
 
         <div class="md:col-span-3">
-          <h4 data-i18n="footer_contact" class="font-display text-sm font-bold text-white">Kontak Resmi</h4>
+          <h4 data-i18n="footer_contact" class="font-display text-sm font-bold text-white">Official Contact</h4>
           <ul class="mt-3 space-y-2 text-sm text-slate-400">
-            <li>KBLI Utama 74100</li>
-            <li>Juwan Studio &bull; Juwan Lab</li>
+            <li>Main KBLI 74100</li>
+            <li>Juwan Studio &bull; Juwan Lab &bull; Advisory</li>
             <li><a id="cms-footer-email" href="mailto:pungpurwanto3@gmail.com" class="text-teal-300 hover:underline">pungpurwanto3@gmail.com</a></li>
           </ul>
         </div>
@@ -451,7 +448,7 @@
       <div class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-slate-800 pt-6 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
         <p class="inline-flex flex-wrap items-center justify-center gap-2 sm:justify-start">
           <span>&copy; 2026 PT Juwan Kreasi Teknologi (JuwanTech). All Rights Reserved. | Version 1.0</span>
-          <!-- Subtle Hidden Admin Trigger (Click padlock or press Ctrl+Shift+A) -->
+          <!-- Subtle Hidden Admin Trigger (Click lock icon or press Ctrl+Shift+A) -->
           <button id="hidden-admin-trigger" type="button" title="Admin" aria-label="Admin Access" class="inline-flex items-center text-slate-700 transition-colors hover:text-slate-500 focus:outline-none">
             <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
           </button>
@@ -470,14 +467,14 @@
   <div id="admin-floating-bar" class="fixed bottom-5 left-5 z-40 hidden items-center gap-2 rounded-2xl border border-teal-500/40 bg-[#0F172A]/95 px-3.5 py-2.5 text-xs text-white shadow-2xl backdrop-blur-md">
     <span class="flex items-center gap-1.5 font-semibold text-teal-300">
       <span class="h-2 w-2 animate-pulse rounded-full bg-teal-400"></span>
-      <span id="admin-mode-label">Mode Admin</span>
+      <span id="admin-mode-label">Admin Mode</span>
     </span>
     <span class="h-4 w-px bg-slate-700"></span>
     <button id="btn-open-cms" type="button" class="rounded-lg bg-[#1D4ED8] px-3 py-1.5 font-semibold text-white transition hover:bg-blue-600">CMS</button>
     <button id="btn-quick-logout" type="button" class="rounded-lg bg-slate-800 px-3 py-1.5 font-semibold text-slate-300 transition hover:bg-rose-600 hover:text-white">Logout</button>
   </div>
 
-  <!-- ADMIN LOGIN MODAL (No default credentials displayed anywhere in UI) -->
+  <!-- ADMIN LOGIN MODAL -->
   <div id="admin-login-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 p-4 backdrop-blur-sm">
     <div class="w-full max-w-md rounded-3xl border border-slate-700 bg-[#0F172A] p-6 text-white shadow-2xl sm:p-8">
       <div class="flex items-center justify-between">
@@ -518,7 +515,7 @@
       <div class="flex items-center justify-between border-b border-slate-200 bg-[#0F172A] px-5 py-4 text-white">
         <div>
           <h3 class="font-display text-lg font-bold">JuwanTech Live CMS</h3>
-          <p id="cms-editing-lang-hint" class="text-xs text-teal-300">Editing language: ID</p>
+          <p id="cms-editing-lang-hint" class="text-xs text-teal-300">Editing language: EN</p>
         </div>
         <button id="btn-close-cms" type="button" aria-label="Close CMS" class="rounded-lg p-2 text-slate-300 hover:bg-slate-800 hover:text-white">
           <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
@@ -527,14 +524,14 @@
 
       <!-- 4 CMS Tabs -->
       <div class="flex flex-wrap gap-1 border-b border-slate-200 bg-slate-50 px-4 py-2.5">
-        <button type="button" data-cms-tab="profil" class="cms-tab-btn rounded-lg bg-[#0F172A] px-3 py-1.5 text-xs font-semibold text-white transition">Profil &amp; Hero</button>
-        <button type="button" data-cms-tab="paket" class="cms-tab-btn rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-200">Layanan &amp; Paket</button>
-        <button type="button" data-cms-tab="kontak" class="cms-tab-btn rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-200">Kontak &amp; Footer</button>
-        <button type="button" data-cms-tab="pengaturan" class="cms-tab-btn rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-200">Pengaturan Admin</button>
+        <button type="button" data-cms-tab="profil" class="cms-tab-btn rounded-lg bg-[#0F172A] px-3 py-1.5 text-xs font-semibold text-white transition">Profile &amp; Hero</button>
+        <button type="button" data-cms-tab="paket" class="cms-tab-btn rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-200">Services</button>
+        <button type="button" data-cms-tab="kontak" class="cms-tab-btn rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-200">Contact &amp; Footer</button>
+        <button type="button" data-cms-tab="pengaturan" class="cms-tab-btn rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-200">Admin Settings</button>
       </div>
 
       <div class="flex-1 space-y-5 overflow-y-auto p-5">
-        <!-- Tab 1: Profil & Hero -->
+        <!-- Tab 1: Profile & Hero -->
         <div id="cms-tab-profil" class="cms-tab-panel space-y-4">
           <div>
             <label for="edit-hero-eyebrow" class="block text-xs font-semibold text-slate-700">Hero Eyebrow</label>
@@ -549,65 +546,65 @@
             <textarea id="edit-hero-subheadline" rows="3" class="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:border-[#1D4ED8] focus:outline-none"></textarea>
           </div>
           <div>
-            <label for="edit-about" class="block text-xs font-semibold text-slate-700">Profil Perusahaan (pisahkan paragraf dengan baris kosong)</label>
+            <label for="edit-about" class="block text-xs font-semibold text-slate-700">Company Profile (separate paragraphs with blank line)</label>
             <textarea id="edit-about" rows="4" class="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:border-[#1D4ED8] focus:outline-none"></textarea>
           </div>
           <div>
-            <label for="edit-visi" class="block text-xs font-semibold text-slate-700">Visi</label>
+            <label for="edit-visi" class="block text-xs font-semibold text-slate-700">Vision</label>
             <textarea id="edit-visi" rows="2" class="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:border-[#1D4ED8] focus:outline-none"></textarea>
           </div>
           <div>
-            <label for="edit-misi" class="block text-xs font-semibold text-slate-700">Misi (1 poin per baris)</label>
+            <label for="edit-misi" class="block text-xs font-semibold text-slate-700">Mission (1 item per line)</label>
             <textarea id="edit-misi" rows="4" class="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:border-[#1D4ED8] focus:outline-none"></textarea>
           </div>
         </div>
 
-        <!-- Tab 2: Layanan & Paket (CRUD) -->
+        <!-- Tab 2: Services -->
         <div id="cms-tab-paket" class="cms-tab-panel hidden space-y-4">
           <div class="flex items-center justify-between">
-            <p class="text-xs text-slate-600">Tambah, ubah, atau hapus paket layanan untuk bahasa aktif.</p>
-            <button id="btn-add-package" type="button" class="rounded-xl bg-[#0D9488] px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-teal-700">+ Tambah Paket</button>
+            <p class="text-xs text-slate-600">Add, edit, or remove service packages for the active language.</p>
+            <button id="btn-add-package" type="button" class="rounded-xl bg-[#0D9488] px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-teal-700">+ Add Package</button>
           </div>
           <div id="cms-packages-editor" class="space-y-4"></div>
         </div>
 
-        <!-- Tab 3: Kontak & Footer -->
+        <!-- Tab 3: Contact & Footer -->
         <div id="cms-tab-kontak" class="cms-tab-panel hidden space-y-4">
           <div>
-            <label for="edit-contact-wa" class="block text-xs font-semibold text-slate-700">Nomor WhatsApp Bisnis (format: 628xxxxxxxxxx)</label>
-            <input id="edit-contact-wa" type="text" placeholder="6281234567890" class="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:border-[#1D4ED8] focus:outline-none" />
+            <label for="edit-contact-wa" class="block text-xs font-semibold text-slate-700">WhatsApp Business Number (e.g. 6281234567890)</label>
+            <input id="edit-contact-wa" type="text" placeholder="628xxxxxxxxxx" class="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:border-[#1D4ED8] focus:outline-none" />
           </div>
           <div>
-            <label for="edit-contact-email" class="block text-xs font-semibold text-slate-700">Email Resmi</label>
+            <label for="edit-contact-email" class="block text-xs font-semibold text-slate-700">Official Email</label>
             <input id="edit-contact-email" type="email" class="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:border-[#1D4ED8] focus:outline-none" />
           </div>
           <div>
-            <label for="edit-contact-address" class="block text-xs font-semibold text-slate-700">Alamat Operasional</label>
+            <label for="edit-contact-address" class="block text-xs font-semibold text-slate-700">Operational Address</label>
             <textarea id="edit-contact-address" rows="2" class="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:border-[#1D4ED8] focus:outline-none"></textarea>
           </div>
           <div>
-            <label for="edit-footer-tagline" class="block text-xs font-semibold text-slate-700">Tagline Footer</label>
+            <label for="edit-footer-tagline" class="block text-xs font-semibold text-slate-700">Footer Tagline</label>
             <textarea id="edit-footer-tagline" rows="3" class="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:border-[#1D4ED8] focus:outline-none"></textarea>
           </div>
         </div>
 
-        <!-- Tab 4: Pengaturan Admin -->
+        <!-- Tab 4: Admin Settings -->
         <div id="cms-tab-pengaturan" class="cms-tab-panel hidden space-y-5">
           <div class="space-y-3 rounded-2xl border border-slate-200 bg-slate-50 p-4">
-            <h4 class="font-display text-sm font-bold text-slate-900">Ubah Kredensial Admin</h4>
+            <h4 class="font-display text-sm font-bold text-slate-900">Change Admin Credentials</h4>
             <div>
-              <label for="edit-admin-user" class="block text-xs font-semibold text-slate-700">Username Baru</label>
+              <label for="edit-admin-user" class="block text-xs font-semibold text-slate-700">New Username</label>
               <input id="edit-admin-user" type="text" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm focus:border-[#1D4ED8] focus:outline-none" />
             </div>
             <div>
-              <label for="edit-admin-pass" class="block text-xs font-semibold text-slate-700">Password Baru (kosongkan jika tidak diubah)</label>
+              <label for="edit-admin-pass" class="block text-xs font-semibold text-slate-700">New Password (leave blank to keep current)</label>
               <input id="edit-admin-pass" type="password" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm focus:border-[#1D4ED8] focus:outline-none" />
             </div>
-            <button id="btn-save-credentials" type="button" class="rounded-xl bg-[#0F172A] px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800">Simpan Kredensial</button>
+            <button id="btn-save-credentials" type="button" class="rounded-xl bg-[#0F172A] px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800">Save Credentials</button>
           </div>
 
           <div class="space-y-3 rounded-2xl border border-slate-200 bg-slate-50 p-4">
-            <h4 class="font-display text-sm font-bold text-slate-900">Export / Import Backup JSON</h4>
+            <h4 class="font-display text-sm font-bold text-slate-900">Export / Import JSON Backup</h4>
             <div class="flex flex-wrap gap-2">
               <button id="btn-export-json" type="button" class="rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-100">Export JSON</button>
               <label class="cursor-pointer rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-100">
@@ -620,7 +617,7 @@
           <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-rose-200 bg-rose-50/70 p-4">
             <div>
               <h4 class="font-display text-sm font-bold text-rose-900">Reset &amp; Logout</h4>
-              <p class="text-xs text-rose-700">Kembalikan konten ke awal atau akhiri sesi admin.</p>
+              <p class="text-xs text-rose-700">Restore default content or end the admin session.</p>
             </div>
             <div class="flex gap-2">
               <button id="btn-reset-cms" type="button" class="rounded-xl border border-rose-300 bg-white px-3.5 py-2 text-xs font-semibold text-rose-700 transition hover:bg-rose-100">Reset Default</button>
@@ -631,91 +628,28 @@
       </div>
 
       <div class="flex items-center justify-end gap-3 border-t border-slate-200 bg-slate-50 px-5 py-3.5">
-        <button id="btn-cancel-cms" type="button" class="rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-100">Tutup</button>
-        <button id="btn-save-cms" type="button" class="rounded-xl bg-gradient-to-r from-[#1D4ED8] to-[#0D9488] px-5 py-2 text-sm font-semibold text-white shadow-sm transition hover:opacity-95">Simpan Perubahan</button>
+        <button id="btn-cancel-cms" type="button" class="rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-100">Close</button>
+        <button id="btn-save-cms" type="button" class="rounded-xl bg-gradient-to-r from-[#1D4ED8] to-[#0D9488] px-5 py-2 text-sm font-semibold text-white shadow-sm transition hover:opacity-95">Save Changes</button>
       </div>
     </div>
   </div>
 
   <!-- =========================================================
-       JAVASCRIPT: BILINGUAL ENGINE, 3-PILLAR ECOSYSTEM & CMS
+       JAVASCRIPT: EN-DEFAULT BILINGUAL ENGINE, 3 PILLARS & CMS
   ========================================================== -->
   <script>
-    const LANG_KEY = 'juwantech_lang_v1';
-    const CMS_KEY = 'juwantech_bilingual_cms_v3';
-    const AUTH_KEY = 'juwantech_auth_v1';
-    const SESSION_KEY = 'juwantech_session_v1';
+    const LANG_KEY = 'juwantech_lang_v2';
+    const CMS_KEY = 'juwantech_cms_v2';
+    const AUTH_KEY = 'juwantech_auth_v2';
+    const SESSION_KEY = 'juwantech_session_v2';
 
     const DEFAULT_AUTH = { username: 'admin', password: 'juwantech2026' };
 
     const UI_STRINGS = {
-      id: {
-        nav_about: 'Tentang',
-        nav_services: 'Layanan',
-        nav_kbli: 'KBLI',
-        nav_contact: 'Kontak',
-        nav_cta: 'Diskusi Proyek',
-        mobile_lang_label: 'Bahasa / Language',
-        hero_cta_primary: 'Ajukan Diskusi Proyek',
-        hero_cta_secondary: 'Lihat Paket Layanan',
-        card_eco_title: 'Ekosistem 3 Pilar JuwanTech',
-        card_kbli_label: 'KBLI Utama',
-        card_kbli_sub: 'Desain Khusus',
-        card_studio_label: 'Pilar 1',
-        card_studio_sub: 'UX/UI, Motion & Foto',
-        card_lab_label: 'Pilar 2',
-        card_lab_sub: 'Web/App, DB & Data',
-        card_adv_label: 'Pilar 3',
-        card_adv_sub: 'Audit, Security & IoT',
-        card_comp_label: 'Kompetensi Lintas Disiplin',
-        about_eyebrow: 'Profil Perusahaan',
-        about_title: 'Menyatukan Kreativitas Visual dengan Keandalan Sistem',
-        director_role: 'Pendiri / Direktur Tunggal • PT Juwan Kreasi Teknologi',
-        vision_title: 'Visi Kami',
-        mission_title: 'Misi Kami',
-        svc_eyebrow: 'Ekosistem Layanan',
-        svc_title: '3 Pilar Kompetensi & Paket Terpadu',
-        svc_sub: 'Pilih layanan spesifik dari Juwan Studio, Juwan Lab, Advisory & Infra, atau gabungkan dalam Paket Terpadu.',
-        filter_all: 'Semua',
-        filter_studio: 'Juwan Studio',
-        filter_lab: 'Juwan Lab',
-        filter_advisory: 'Advisory & Infra',
-        filter_integrated: 'Terpadu',
-        scope_note_title: 'Catatan Ruang Lingkup & Tata Kelola UMK:',
-        scope_note_body: 'Layanan tata kelola & audit TI diposisikan sebagai IT governance & risk review / readiness review (advisory). Aktivitas fotografi komersial, jaringan (network), serta integrasi IoT dijalankan secara bertahap atau melalui kemitraan teknis sesuai penyesuaian KBLI di OSS RBA.',
-        popular_badge: 'Paling Populer',
-        kbli_eyebrow: 'Legalitas & KBLI',
-        kbli_title: 'Pemetaan Bidang Usaha (OSS RBA)',
-        kbli_sub: 'Berlandaskan KBLI utama 74100 dengan dukungan 59112, 62019, 63112, dan 62029 serta catatan ekspansi untuk fotografi, tata kelola/audit TI, dan IoT.',
-        th_status: 'Status',
-        th_code: 'Kode KBLI',
-        th_field: 'Bidang Kegiatan',
-        th_scope: 'Cakupan Layanan & Catatan',
-        contact_eyebrow: 'Hubungi Kami',
-        contact_title: 'Siap Memulai Proyek Digital Anda?',
-        contact_sub: 'Sampaikan kebutuhan desain UX/UI, motion, video, fotografi, aplikasi/database, data science, maupun tata kelola dan keamanan sistem Anda.',
-        label_address: 'Alamat Operasional',
-        label_email: 'Email Resmi',
-        form_title: 'Formulir Diskusi Proyek',
-        form_name: 'Nama Lengkap',
-        form_name_ph: 'Nama Anda',
-        form_org: 'Instansi / Usaha (Opsional)',
-        form_org_ph: 'Nama Perusahaan / UMKM',
-        form_pkg: 'Pilih Paket / Pilar Layanan',
-        form_msg: 'Ringkasan Kebutuhan',
-        form_msg_ph: 'Ceritakan singkat kebutuhan UI/UX, video/foto, web/app, database, analitik, atau keamanan sistem...',
-        btn_wa: 'Kirim via WhatsApp',
-        btn_email: 'Kirim via Email',
-        footer_pic: 'Penanggung Jawab',
-        footer_nav: 'Navigasi',
-        footer_contact: 'Kontak Resmi',
-        admin_mode: 'Mode Admin',
-        custom_opt: 'Konsultasi Kebutuhan Khusus'
-      },
       en: {
         nav_about: 'About',
         nav_services: 'Services',
-        nav_kbli: 'KBLI & Scope',
+        nav_kbli: 'KBLI',
         nav_contact: 'Contact',
         nav_cta: 'Start a Project',
         mobile_lang_label: 'Language / Bahasa',
@@ -737,7 +671,7 @@
         vision_title: 'Our Vision',
         mission_title: 'Our Mission',
         svc_eyebrow: 'Service Ecosystem',
-        svc_title: '3 Competency Pillars & Integrated Bundle',
+        svc_title: '3 Competency Pillars & Integrated Package',
         svc_sub: 'Choose focused services from Juwan Studio, Juwan Lab, Advisory & Infra, or combine them into one Integrated Package.',
         filter_all: 'All',
         filter_studio: 'Juwan Studio',
@@ -745,28 +679,28 @@
         filter_advisory: 'Advisory & Infra',
         filter_integrated: 'Integrated',
         scope_note_title: 'Scope & UMK Governance Note:',
-        scope_note_body: 'IT governance & audit services are framed as IT governance & risk review / readiness review (advisory). Commercial photography, networking, and IoT integration are delivered in phases or via technical partners aligned with OSS RBA KBLI updates.',
+        scope_note_body: 'IT governance & audit services are framed as IT governance & risk review / readiness advisory. Commercial photography, networking, and IoT integration are delivered in phases or via technical partners aligned with OSS RBA KBLI updates.',
         popular_badge: 'Most Popular',
         kbli_eyebrow: 'Legality & KBLI',
         kbli_title: 'Business Field Mapping (OSS RBA)',
-        kbli_sub: 'Anchored by Main KBLI 74100 with supporting codes 59112, 62019, 63112, and 62029, plus expansion notes for photography, IT governance/audit, and IoT.',
+        kbli_sub: 'Anchored on Main KBLI 74100 with supporting codes 59112, 62019, 62029, and 63112, plus notes for commercial photography, governance/audit, network/security, and IoT.',
         th_status: 'Status',
         th_code: 'KBLI Code',
         th_field: 'Activity Field',
         th_scope: 'Service Scope & Notes',
         contact_eyebrow: 'Contact Us',
         contact_title: 'Ready to Start Your Digital Project?',
-        contact_sub: 'Share your UX/UI, motion, video, photography, web/app, database, data science, or IT governance & security needs.',
+        contact_sub: 'Share your UX/UI, motion design, video editing, photography, web/app, database, data science, IT governance & audit, network, security, or IoT needs.',
         label_address: 'Operational Address',
         label_email: 'Official Email',
         form_title: 'Project Inquiry Form',
         form_name: 'Full Name',
         form_name_ph: 'Your Name',
-        form_org: 'Company / Organization (Optional)',
-        form_org_ph: 'Company / Startup Name',
+        form_org: 'Organization / Business (Optional)',
+        form_org_ph: 'Company / UMK Name',
         form_pkg: 'Select Package / Service Pillar',
         form_msg: 'Project Summary',
-        form_msg_ph: 'Briefly describe your UI/UX, video/photo, web/app, database, analytics, or security requirements...',
+        form_msg_ph: 'Briefly describe your UX/UI, motion/video/photo, web/app, database, analytics, governance, security, or IoT requirements...',
         btn_wa: 'Send via WhatsApp',
         btn_email: 'Send via Email',
         footer_pic: 'Responsible Person',
@@ -774,25 +708,88 @@
         footer_contact: 'Official Contact',
         admin_mode: 'Admin Mode',
         custom_opt: 'Custom Requirement Consultation'
+      },
+      id: {
+        nav_about: 'Tentang',
+        nav_services: 'Layanan',
+        nav_kbli: 'KBLI',
+        nav_contact: 'Kontak',
+        nav_cta: 'Diskusi Proyek',
+        mobile_lang_label: 'Bahasa / Language',
+        hero_cta_primary: 'Ajukan Diskusi Proyek',
+        hero_cta_secondary: 'Lihat Paket Layanan',
+        card_eco_title: 'Ekosistem 3 Pilar JuwanTech',
+        card_kbli_label: 'KBLI Utama',
+        card_kbli_sub: 'Desain Khusus',
+        card_studio_label: 'Pilar 1',
+        card_studio_sub: 'UX/UI, Motion & Foto',
+        card_lab_label: 'Pillar 2',
+        card_lab_sub: 'Web/App, DB & Data',
+        card_adv_label: 'Pilar 3',
+        card_adv_sub: 'Audit, Security & IoT',
+        card_comp_label: 'Kompetensi Lintas Disiplin',
+        about_eyebrow: 'Profil Perusahaan',
+        about_title: 'Menyatukan Kreativitas Visual dengan Keandalan Sistem',
+        director_role: 'Pendiri / Direktur Tunggal • PT Juwan Kreasi Teknologi',
+        vision_title: 'Visi Kami',
+        mission_title: 'Misi Kami',
+        svc_eyebrow: 'Ekosistem Layanan',
+        svc_title: '3 Pilar Kompetensi & Paket Terpadu',
+        svc_sub: 'Pilih layanan spesifik dari Juwan Studio, Juwan Lab, Advisory & Infra, atau gabungkan dalam Paket Terpadu.',
+        filter_all: 'Semua',
+        filter_studio: 'Juwan Studio',
+        filter_lab: 'Juwan Lab',
+        filter_advisory: 'Advisory & Infra',
+        filter_integrated: 'Terpadu',
+        scope_note_title: 'Catatan Ruang Lingkup & Tata Kelola UMK:',
+        scope_note_body: 'Layanan tata kelola & audit TI diposisikan sebagai IT governance & risk review / readiness advisory. Fotografi komersial, jaringan (network), serta integrasi IoT dijalankan bertahap atau melalui kemitraan teknis sesuai penyesuaian KBLI di OSS RBA.',
+        popular_badge: 'Paling Populer',
+        kbli_eyebrow: 'Legalitas & KBLI',
+        kbli_title: 'Pemetaan Bidang Usaha (OSS RBA)',
+        kbli_sub: 'Berlandaskan KBLI utama 74100 dengan dukungan 59112, 62019, 62029, dan 63112, serta catatan untuk fotografi komersial, tata kelola/audit, jaringan/keamanan, dan IoT.',
+        th_status: 'Status',
+        th_code: 'Kode KBLI',
+        th_field: 'Bidang Kegiatan',
+        th_scope: 'Cakupan Layanan & Catatan',
+        contact_eyebrow: 'Hubungi Kami',
+        contact_title: 'Siap Memulai Proyek Digital Anda?',
+        contact_sub: 'Sampaikan kebutuhan UX/UI, motion design, video editing, fotografi, web/app, database, data science, tata kelola & audit TI, network, keamanan, atau IoT.',
+        label_address: 'Alamat Operasional',
+        label_email: 'Email Resmi',
+        form_title: 'Formulir Diskusi Proyek',
+        form_name: 'Nama Lengkap',
+        form_name_ph: 'Nama Anda',
+        form_org: 'Instansi / Usaha (Opsional)',
+        form_org_ph: 'Nama Perusahaan / UMKM',
+        form_pkg: 'Pilih Paket / Pilar Layanan',
+        form_msg: 'Ringkasan Kebutuhan',
+        form_msg_ph: 'Ceritakan singkat kebutuhan UX/UI, motion/video/foto, web/app, database, analitik, tata kelola, keamanan, atau IoT...',
+        btn_wa: 'Kirim via WhatsApp',
+        btn_email: 'Kirim via Email',
+        footer_pic: 'Penanggung Jawab',
+        footer_nav: 'Navigasi',
+        footer_contact: 'Kontak Resmi',
+        admin_mode: 'Mode Admin',
+        custom_opt: 'Konsultasi Kebutuhan Khusus'
       }
     };
 
     const KBLI_ROWS = {
-      id: [
-        { status: 'Utama', primary: true, code: '74100', field: 'Aktivitas Desain Khusus', scope: 'Desain UX/UI, brand identity, tata letak grafis, dan pedoman visual (Juwan Studio).' },
-        { status: 'Pendukung', primary: false, code: '59112', field: 'Produksi Film, Video & Konten Audio-Visual', scope: 'Motion design, video editing, explainer, dan konten kampanye digital (Juwan Studio).' },
-        { status: 'Pendukung', primary: false, code: '62019', field: 'Pemrograman Komputer Lainnya', scope: 'Web & app development, pemrograman database, dan integrasi API (Juwan Lab).' },
-        { status: 'Pendukung', primary: false, code: '63112', field: 'Pengolahan Data & Analitik', scope: 'Data science terapan, penataan dataset, dan dasbor analitik/monitoring (Juwan Lab).' },
-        { status: 'Pendukung', primary: false, code: '62029', field: 'Konsultasi Komputer & Manajemen Fasilitas', scope: 'IT governance & risk review (advisory), arsitektur sistem, dan penguatan keamanan dasar (Advisory & Infra).' },
-        { status: 'Opsional / Bertahap', primary: false, code: 'Fotografi • Network • IoT', field: 'Ekspansi Fotografi, Jaringan & IoT', scope: 'Fotografi komersial/produk, infrastruktur network, dan integrasi perangkat IoT ditambahkan bertahap atau melalui kemitraan sesuai profil risiko UMK.' }
-      ],
       en: [
         { status: 'Main', primary: true, code: '74100', field: 'Specialized Design Activities', scope: 'UX/UI design, brand identity, graphic layouts, and visual guidelines (Juwan Studio).' },
-        { status: 'Supporting', primary: false, code: '59112', field: 'Film, Video & Audio-Visual Production', scope: 'Motion design, video editing, explainers, and digital campaign media (Juwan Studio).' },
+        { status: 'Supporting', primary: false, code: '59112', field: 'Motion Picture, Video & Audio-Visual Production', scope: 'Motion design, video editing, explainers, and digital campaign media (Juwan Studio).' },
         { status: 'Supporting', primary: false, code: '62019', field: 'Other Computer Programming Activities', scope: 'Web & app development, database programming, and API integrations (Juwan Lab).' },
+        { status: 'Supporting', primary: false, code: '62029', field: 'Computer Consultancy & Facility Management', scope: 'IT governance & audit readiness advisory, architecture review, and baseline system security (Advisory & Infra).' },
         { status: 'Supporting', primary: false, code: '63112', field: 'Data Processing & Analytics', scope: 'Applied data science, dataset structuring, and analytics dashboards (Juwan Lab).' },
-        { status: 'Supporting', primary: false, code: '62029', field: 'Computer Consultancy & Facility Management', scope: 'IT governance & risk review (advisory), system architecture, and baseline security hardening (Advisory & Infra).' },
-        { status: 'Optional / Phased', primary: false, code: 'Photography • Network • IoT', field: 'Photography, Networking & IoT Expansion', scope: 'Commercial/product photography, network infrastructure, and IoT device integration added in phases or via technical partners aligned with UMK risk.' }
+        { status: 'Phased / Note', primary: false, code: 'Photo • Net • IoT', field: 'Commercial Photography, Networking & IoT', scope: 'Commercial photography, network planning, and IoT integration added in phases or via technical partners per OSS RBA UMK risk.' }
+      ],
+      id: [
+        { status: 'Utama', primary: true, code: '74100', field: 'Aktivitas Desain Khusus', scope: 'Desain UX/UI, identitas merek, tata letak grafis, dan pedoman visual (Juwan Studio).' },
+        { status: 'Pendukung', primary: false, code: '59112', field: 'Produksi Film, Video & Audio-Visual', scope: 'Motion design, video editing, explainer, dan konten kampanye digital (Juwan Studio).' },
+        { status: 'Pendukung', primary: false, code: '62019', field: 'Pemrograman Komputer Lainnya', scope: 'Web & app development, pemrograman database, dan integrasi API (Juwan Lab).' },
+        { status: 'Pendukung', primary: false, code: '62029', field: 'Konsultasi Komputer & Manajemen Fasilitas', scope: 'Advisory tata kelola & kesiapan audit TI, tinjauan arsitektur, dan keamanan sistem dasar (Advisory & Infra).' },
+        { status: 'Pendukung', primary: false, code: '63112', field: 'Pengolahan Data & Analitik', scope: 'Data science terapan, penataan dataset, dan dasbor analitik (Juwan Lab).' },
+        { status: 'Bertahap / Catatan', primary: false, code: 'Foto • Net • IoT', field: 'Fotografi Komersial, Jaringan & IoT', scope: 'Fotografi komersial, perancangan jaringan, dan integrasi IoT dijalankan bertahap atau lewat mitra teknis sesuai risiko UMK OSS RBA.' }
       ]
     };
 
@@ -802,27 +799,83 @@
         contactEmail: 'pungpurwanto3@gmail.com',
         contactAddress: 'Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kabupaten Bekasi, Jawa Barat'
       },
-      id: {
-        heroEyebrow: 'PT JUWAN KREASI TEKNOLOGI • KBLI UTAMA 74100',
-        heroHeadline: 'Identitas Visual Tajam, Konten Gerak Hidup, dan Sistem Digital yang Aman',
-        heroSubheadline: 'JuwanTech menyatukan Juwan Studio (UX/UI, brand, motion, video, fotografi), Juwan Lab (web/app, database, data science), serta Advisory & Infra (tata kelola & audit TI, network, security, IoT).',
-        about: 'PT Juwan Kreasi Teknologi (JuwanTech) adalah Perseroan Terbatas Perorangan (UMK) di Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kabupaten Bekasi, yang dipimpin oleh Purwanto, S.Kom., M.Kom.\n\nDengan KBLI utama 74100 sebagai fondasi, kami mengintegrasikan tiga pilar kompetensi: Juwan Studio (kreatif & visual), Juwan Lab (software & data), dan Juwan Advisory & Infra (tata kelola, jaringan, keamanan, dan IoT).',
-        visi: 'Menjadi mitra kreatif dan teknologi terpercaya yang menghadirkan identitas visual berkarakter, konten gerak komunikatif, serta sistem digital yang aman dan mudah diadopsi oleh bisnis, lembaga, dan masyarakat.',
+      en: {
+        heroEyebrow: 'PT JUWAN KREASI TEKNOLOGI • MAIN KBLI 74100',
+        heroHeadline: 'Sharp Visual Identity, Living Motion, and Secure Digital Systems',
+        heroSubheadline: 'JuwanTech unites Juwan Studio (UX/UI, motion design, video editing, photography), Juwan Lab (web/app dev, databases, data science & dashboards), and Juwan Advisory & Infra (IT governance & audit, network, system security, IoT integration).',
+        about: 'PT Juwan Kreasi Teknologi (JuwanTech) is an Indonesian PT Perorangan (UMK) based at Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kabupaten Bekasi, led by Purwanto, S.Kom., M.Kom.\n\nAnchored on Main KBLI 74100, we deliver creative visual systems, engineering, analytics, and security-minded digital infrastructure.',
+        visi: 'To be a trusted creative and technology partner delivering distinctive visual identities, living motion content, and secure digital systems adopted effortlessly by businesses, institutions, and communities.',
         misi: [
-          'Juwan Studio: Merancang UX/UI, brand identity, motion design, video editing, serta fotografi komersial & produk yang komunikatif.',
-          'Juwan Lab: Mengembangkan aplikasi web/mobile, pemrograman database, dan dasbor data science yang rapi serta terukur.',
-          'Advisory & Infra: Menyediakan IT governance & risk review, perencanaan network, penguatan keamanan sistem, dan integrasi IoT bertahap.',
-          'Tata Kelola Transparan: Menjaga kejelasan ruang lingkup, linimasa, dokumentasi serah terima, dan kepatuhan administrasi badan usaha.'
+          'Juwan Studio: Craft UX/UI, brand identity, motion design, video editing, and commercial photography.',
+          'Juwan Lab: Build web/app platforms, database systems, and applied data science dashboards.',
+          'Advisory & Infra: Support IT governance & audit readiness, network design, system security hardening, and phased IoT integration.',
+          'Transparent Execution: Maintain clear scopes, schedules, handover documentation, and compliant corporate administration.'
         ],
-        footerTagline: 'Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kabupaten Bekasi. Mitra kreatif visual, rekayasa perangkat lunak, data, dan keamanan digital.',
+        footerTagline: 'Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kabupaten Bekasi. Visual creativity, software engineering, data, and digital security.',
         packages: [
           {
             id: 'pkg-studio',
             category: 'studio',
             badge: 'Juwan Studio • KBLI 74100, 59112',
-            title: 'Desain UX/UI, Motion & Foto',
-            description: 'Solusi visual menyeluruh untuk merek, antarmuka digital, konten gerak, serta fotografi komersial & produk.',
-            bullets: ['Desain UX/UI & Brand Identity', 'Motion Design & Video Editing', 'Fotografi Komersial & Produk (opsional)'],
+            title: 'UX/UI, Motion, Video & Photo',
+            description: 'Visual identity, interface design, motion graphics, video editing, and commercial photography.',
+            bullets: ['UX/UI & Brand Identity', 'Motion Design & Video Editing', 'Commercial Photography (phased)'],
+            cta: 'Select Juwan Studio',
+            highlight: false
+          },
+          {
+            id: 'pkg-lab',
+            category: 'lab',
+            badge: 'Juwan Lab • KBLI 62019, 63112',
+            title: 'Web/App, Database & Data',
+            description: 'Modern web/app development, structured database programming, and data science dashboards.',
+            bullets: ['Web & App Development', 'Database Programming & Tuning', 'Data Science & BI Dashboards'],
+            cta: 'Select Juwan Lab',
+            highlight: false
+          },
+          {
+            id: 'pkg-advisory',
+            category: 'advisory',
+            badge: 'Advisory & Infra • KBLI 62029',
+            title: 'Governance, Network, Security & IoT',
+            description: 'IT governance & audit advisory, network architecture, system security, and IoT integration.',
+            bullets: ['IT Governance & Audit Readiness', 'Network & System Security', 'IoT Integration (phased/partner)'],
+            cta: 'Select Advisory & Infra',
+            highlight: false
+          },
+          {
+            id: 'pkg-terpadu',
+            category: 'terpadu',
+            badge: 'Integrated Package • JuwanTech',
+            title: 'End-to-End Digital Launch',
+            description: 'Unified visual & motion assets, web/app engineering, and baseline security in one workflow.',
+            bullets: ['UX/UI, motion & campaign assets', 'Web/app & database deployment', 'Access control & security baseline'],
+            cta: 'Select Integrated Package',
+            highlight: true
+          }
+        ]
+      },
+      id: {
+        heroEyebrow: 'PT JUWAN KREASI TEKNOLOGI • KBLI UTAMA 74100',
+        heroHeadline: 'Identitas Visual Tajam, Konten Gerak Hidup, dan Sistem Digital yang Aman',
+        heroSubheadline: 'JuwanTech menyatukan Juwan Studio (UX/UI, motion design, video editing, fotografi), Juwan Lab (web/app dev, database, data science & dasbor), serta Juwan Advisory & Infra (tata kelola & audit TI, network, keamanan sistem, integrasi IoT).',
+        about: 'PT Juwan Kreasi Teknologi (JuwanTech) adalah PT Perorangan (UMK) di Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kabupaten Bekasi, yang dipimpin oleh Purwanto, S.Kom., M.Kom.\n\nBerlandaskan KBLI utama 74100, kami menghadirkan sistem visual kreatif, rekayasa perangkat lunak, analitik, dan infrastruktur digital berorientasi keamanan.',
+        visi: 'Menjadi mitra kreatif dan teknologi terpercaya yang menghadirkan identitas visual berkarakter, konten gerak hidup, serta sistem digital yang aman dan mudah diadopsi.',
+        misi: [
+          'Juwan Studio: Merancang UX/UI, identitas merek, motion design, video editing, dan fotografi komersial.',
+          'Juwan Lab: Membangun aplikasi web/mobile, sistem database, dan dasbor data science terapan.',
+          'Advisory & Infra: Mendukung kesiapan tata kelola & audit TI, perancangan jaringan, penguatan keamanan sistem, dan integrasi IoT bertahap.',
+          'Eksekusi Transparan: Menjaga kejelasan ruang lingkup, linimasa, dokumentasi serah terima, dan kepatuhan administrasi.'
+        ],
+        footerTagline: 'Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kabupaten Bekasi. Kreativitas visual, rekayasa perangkat lunak, data, dan keamanan digital.',
+        packages: [
+          {
+            id: 'pkg-studio',
+            category: 'studio',
+            badge: 'Juwan Studio • KBLI 74100, 59112',
+            title: 'UX/UI, Motion, Video & Foto',
+            description: 'Identitas visual, desain antarmuka, motion graphics, video editing, dan fotografi komersial.',
+            bullets: ['UX/UI & Identitas Merek', 'Motion Design & Video Editing', 'Fotografi Komersial (bertahap)'],
             cta: 'Pilih Juwan Studio',
             highlight: false
           },
@@ -831,8 +884,8 @@
             category: 'lab',
             badge: 'Juwan Lab • KBLI 62019, 63112',
             title: 'Web/App, Database & Data',
-            description: 'Pengembangan sistem aplikasi modern, arsitektur database terstruktur, serta pengolahan data & dasbor analitik.',
-            bullets: ['Web & App Development', 'Pemrograman & Optimasi Database', 'Data Science & Dasbor Analitik'],
+            description: 'Pengembangan web/app modern, pemrograman database terstruktur, dan dasbor data science.',
+            bullets: ['Web & App Development', 'Pemrograman & Optimasi Database', 'Data Science & Dasbor BI'],
             cta: 'Pilih Juwan Lab',
             highlight: false
           },
@@ -840,9 +893,9 @@
             id: 'pkg-advisory',
             category: 'advisory',
             badge: 'Advisory & Infra • KBLI 62029',
-            title: 'Tata Kelola, Security & IoT',
-            description: 'Pendampingan tata kelola & evaluasi risiko TI, perancangan jaringan, penguatan keamanan sistem, serta integrasi IoT.',
-            bullets: ['Tata Kelola & Audit TI (Risk Review)', 'Jaringan (Network) & System Security', 'Integrasi IoT (bertahap / mitra)'],
+            title: 'Tata Kelola, Network, Security & IoT',
+            description: 'Advisory tata kelola & audit TI, arsitektur jaringan, keamanan sistem, dan integrasi IoT.',
+            bullets: ['Kesiapan Tata Kelola & Audit TI', 'Jaringan & Keamanan Sistem', 'Integrasi IoT (bertahap/mitra)'],
             cta: 'Pilih Advisory & Infra',
             highlight: false
           },
@@ -851,65 +904,9 @@
             category: 'terpadu',
             badge: 'Paket Terpadu • JuwanTech',
             title: 'Peluncuran Digital Terpadu',
-            description: 'Kombinasi visual & motion, pengembangan sistem/aplikasi, serta keamanan dasar dalam satu alur kerja terukur.',
-            bullets: ['Identitas visual, UX/UI & video kampanye', 'Web/app & database siap operasional', 'Pengaturan akses & keamanan dasar'],
+            description: 'Aset visual & motion terpadu, rekayasa web/app, dan keamanan dasar dalam satu alur kerja.',
+            bullets: ['UX/UI, motion & aset kampanye', 'Deployment web/app & database', 'Kontrol akses & keamanan dasar'],
             cta: 'Pilih Paket Terpadu',
-            highlight: true
-          }
-        ]
-      },
-      en: {
-        heroEyebrow: 'PT JUWAN KREASI TEKNOLOGI • MAIN KBLI 74100',
-        heroHeadline: 'Sharp Visual Identity, Dynamic Motion Content, and Secure Digital Systems',
-        heroSubheadline: 'JuwanTech unites Juwan Studio (UX/UI, brand, motion, video, photography), Juwan Lab (web/app, databases, data science), and Advisory & Infra (IT governance & risk review, network, security, IoT).',
-        about: 'PT Juwan Kreasi Teknologi (JuwanTech) is an Individual Limited Liability Company (PT Perorangan / UMK) in Cikarang Barat, Bekasi Regency, led by Purwanto, S.Kom., M.Kom.\n\nAnchored by Main KBLI 74100, we integrate three competency pillars: Juwan Studio (creative & visual), Juwan Lab (software & data), and Juwan Advisory & Infra (governance, networking, security, and IoT).',
-        visi: 'To become a trusted creative and technology partner delivering distinctive visual identities, communicative motion content, and secure digital systems easily adopted by businesses, institutions, and communities.',
-        misi: [
-          'Juwan Studio: Craft UX/UI, brand identity, motion design, video editing, and commercial/product photography.',
-          'Juwan Lab: Build web/app platforms, database systems, and applied data science dashboards.',
-          'Advisory & Infra: Provide IT governance & risk reviews, network planning, system security hardening, and phased IoT integration.',
-          'Transparent Governance: Maintain clear scope, schedules, formal handover documentation, and compliant corporate administration.'
-        ],
-        footerTagline: 'Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Bekasi Regency. Your partner for visual creativity, software engineering, data, and digital security.',
-        packages: [
-          {
-            id: 'pkg-studio',
-            category: 'studio',
-            badge: 'Juwan Studio • KBLI 74100, 59112',
-            title: 'UX/UI, Motion & Photography',
-            description: 'Complete visual solutions for brands, digital interfaces, motion content, and commercial/product photography.',
-            bullets: ['UX/UI Design & Brand Identity', 'Motion Design & Video Editing', 'Commercial & Product Photography (optional)'],
-            cta: 'Choose Juwan Studio',
-            highlight: false
-          },
-          {
-            id: 'pkg-lab',
-            category: 'lab',
-            badge: 'Juwan Lab • KBLI 62019, 63112',
-            title: 'Web/App, Database & Data',
-            description: 'Modern application engineering, structured database programming, and applied data science dashboards.',
-            bullets: ['Web & App Development', 'Database Programming & Optimization', 'Data Science & Analytics Dashboards'],
-            cta: 'Choose Juwan Lab',
-            highlight: false
-          },
-          {
-            id: 'pkg-advisory',
-            category: 'advisory',
-            badge: 'Advisory & Infra • KBLI 62029',
-            title: 'Governance, Security & IoT',
-            description: 'IT governance & risk review advisory, network design, system security hardening, and phased IoT integration.',
-            bullets: ['IT Governance & Audit (Risk Review)', 'Network & System Security', 'IoT Integration (phased / partner)'],
-            cta: 'Choose Advisory & Infra',
-            highlight: false
-          },
-          {
-            id: 'pkg-terpadu',
-            category: 'terpadu',
-            badge: 'Integrated Bundle • JuwanTech',
-            title: 'Integrated Digital Launch',
-            description: 'Unified visual & motion assets, web/app system build, and baseline security in one structured workflow.',
-            bullets: ['Brand identity, UX/UI & campaign video', 'Production-ready web/app & database', 'Access control & baseline security'],
-            cta: 'Choose Integrated Bundle',
             highlight: true
           }
         ]
@@ -929,8 +926,8 @@
           const parsed = JSON.parse(raw);
           return {
             shared: Object.assign({}, DEFAULT_CMS.shared, parsed.shared || {}),
-            id: Object.assign({}, DEFAULT_CMS.id, parsed.id || {}),
-            en: Object.assign({}, DEFAULT_CMS.en, parsed.en || {})
+            en: Object.assign({}, DEFAULT_CMS.en, parsed.en || {}),
+            id: Object.assign({}, DEFAULT_CMS.id, parsed.id || {})
           };
         }
       } catch (e) {}
@@ -945,7 +942,9 @@
       return Object.assign({}, DEFAULT_AUTH);
     }
 
-    let currentLang = localStorage.getItem(LANG_KEY) === 'en' ? 'en' : 'id';
+    // Default MUST be English ('en'), ignoring stale prior localStorage keys unless explicitly switched via juwantech_lang_v2
+    const savedLang = localStorage.getItem(LANG_KEY);
+    let currentLang = savedLang === 'id' ? 'id' : 'en';
     let cmsStore = getCmsData();
     let currentFilter = 'all';
     let draftPackages = [];
@@ -969,10 +968,20 @@
       toastTimer = setTimeout(() => toast.classList.add('hidden'), 3500);
     }
 
-    // Selective Gradient Hero Headline Renderer (ID & EN)
+    // Selective Color-Gradient Hero Headline Renderer
     function renderHeroHeadline(text, lang) {
       const el = document.getElementById('cms-hero-headline');
       const normalized = String(text || '').trim();
+
+      if (lang === 'en' && normalized === 'Sharp Visual Identity, Living Motion, and Secure Digital Systems') {
+        el.innerHTML = [
+          '<span class="text-white">Sharp Visual Identity,</span>',
+          '<span class="bg-gradient-to-r from-blue-400 to-teal-300 bg-clip-text text-transparent">Living Motion,</span>',
+          '<span class="text-slate-300">and</span>',
+          '<span class="text-teal-300">Secure Digital Systems</span>'
+        ].join(' ');
+        return;
+      }
 
       if (lang === 'id' && normalized === 'Identitas Visual Tajam, Konten Gerak Hidup, dan Sistem Digital yang Aman') {
         el.innerHTML = [
@@ -984,17 +993,7 @@
         return;
       }
 
-      if (lang === 'en' && normalized === 'Sharp Visual Identity, Dynamic Motion Content, and Secure Digital Systems') {
-        el.innerHTML = [
-          '<span class="text-white">Sharp Visual Identity,</span>',
-          '<span class="bg-gradient-to-r from-blue-400 to-teal-300 bg-clip-text text-transparent">Dynamic Motion Content,</span>',
-          '<span class="text-slate-300">and</span>',
-          '<span class="text-teal-300">Secure Digital Systems</span>'
-        ].join(' ');
-        return;
-      }
-
-      const match = normalized.match(/^([^,]+,)\s*([^,]+,)\s*(dan\s+|and\s+)(.+)$/i);
+      const match = normalized.match(/^([^,]+,)\s*([^,]+,)\s*(and\s+|dan\s+)(.+)$/i);
       if (match) {
         el.innerHTML = [
           `<span class="text-white">${escapeHtml(match[1])}</span>`,
@@ -1123,7 +1122,7 @@
           <h3 class="mt-4 font-display text-lg font-bold ${isDark ? 'text-white' : 'text-slate-900'}">${escapeHtml(pkg.title)}</h3>
           <p class="mt-2 text-sm ${isDark ? 'text-slate-300' : 'text-slate-600'}">${escapeHtml(pkg.description)}</p>
           <ul class="mt-5 flex-1 space-y-2.5 text-sm ${isDark ? 'text-slate-200' : 'text-slate-600'}">${bullets}</ul>
-          <button type="button" data-package="${escapeHtml(pkg.title)}" class="select-package-btn mt-6 w-full rounded-xl px-4 py-2.5 text-sm font-semibold transition ${btnStyle}">${escapeHtml(pkg.cta || 'Pilih')}</button>
+          <button type="button" data-package="${escapeHtml(pkg.title)}" class="select-package-btn mt-6 w-full rounded-xl px-4 py-2.5 text-sm font-semibold transition ${btnStyle}">${escapeHtml(pkg.cta || 'Select')}</button>
         `;
         grid.appendChild(card);
       });
@@ -1133,12 +1132,12 @@
           const pkgTitle = btn.dataset.package;
           paketSelect.value = pkgTitle;
           if (!pesanInput.value.trim()) {
-            pesanInput.value = currentLang === 'en'
-              ? `Hello JuwanTech, I am interested in discussing ${pkgTitle}. Please share the scope, timeline, and quotation details.`
-              : `Halo JuwanTech, saya tertarik mendiskusikan ${pkgTitle}. Mohon informasi ruang lingkup, estimasi waktu, dan penawaran biayanya.`;
+            pesanInput.value = currentLang === 'id'
+              ? `Halo JuwanTech, saya tertarik mendiskusikan ${pkgTitle}. Mohon informasi ruang lingkup, linimasa, dan penawaran.`
+              : `Hello JuwanTech, I would like to discuss ${pkgTitle}. Please share scope, timeline, and quotation details.`;
           }
-          document.getElementById('kontak').scrollIntoView({ behavior: 'smooth' });
-          showToast((currentLang === 'en' ? 'Selected package: ' : 'Paket dipilih: ') + pkgTitle);
+          document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+          showToast((currentLang === 'id' ? 'Paket dipilih: ' : 'Selected package: ') + pkgTitle);
         });
       });
     }
@@ -1161,13 +1160,13 @@
       }
     }
 
-    // Language Switcher Events
+    // Language Switcher
     document.querySelectorAll('.lang-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
-        currentLang = btn.dataset.langBtn;
+        currentLang = btn.dataset.langBtn === 'id' ? 'id' : 'en';
         localStorage.setItem(LANG_KEY, currentLang);
         renderAll();
-        showToast(currentLang === 'en' ? 'Switched to English' : 'Beralih ke Bahasa Indonesia');
+        showToast(currentLang === 'id' ? 'Beralih ke Bahasa Indonesia' : 'Switched to English');
       });
     });
 
@@ -1187,41 +1186,42 @@
       });
     });
 
-    // Form Inquiry (WhatsApp & Email)
+    // Inquiry Form (WhatsApp & Email)
     function buildSummary() {
-      const nama = document.getElementById('nama').value.trim() || (currentLang === 'en' ? 'Prospective Client' : 'Calon Klien');
+      const nama = document.getElementById('nama').value.trim() || (currentLang === 'id' ? 'Calon Klien' : 'Prospective Client');
       const instansi = document.getElementById('instansi').value.trim();
       const paket = paketSelect.value;
       const pesan = pesanInput.value.trim();
-      if (currentLang === 'en') {
-        return `Hello PT Juwan Kreasi Teknologi (JuwanTech),\n\nI am ${nama}${instansi ? ` from ${instansi}` : ''}.\nSelected package: ${paket}\n\nProject summary:\n${pesan}\n\nThank you.`;
+      if (currentLang === 'id') {
+        return `Halo PT Juwan Kreasi Teknologi (JuwanTech),\n\nSaya ${nama}${instansi ? ` dari ${instansi}` : ''}.\nPaket pilihan: ${paket}\n\nRingkasan kebutuhan:\n${pesan}\n\nTerima kasih.`;
       }
-      return `Halo PT Juwan Kreasi Teknologi (JuwanTech),\n\nSaya ${nama}${instansi ? ` dari ${instansi}` : ''}.\nPaket pilihan: ${paket}\n\nRingkasan kebutuhan:\n${pesan}\n\nTerima kasih.`;
+      return `Hello PT Juwan Kreasi Teknologi (JuwanTech),\n\nI am ${nama}${instansi ? ` from ${instansi}` : ''}.\nSelected package: ${paket}\n\nProject summary:\n${pesan}\n\nThank you.`;
     }
 
     document.getElementById('inquiry-form').addEventListener('submit', (e) => {
       e.preventDefault();
-      const subject = encodeURIComponent(`Diskusi Proyek — ${paketSelect.value}`);
+      const subject = encodeURIComponent(`Project Inquiry — ${paketSelect.value}`);
       const body = encodeURIComponent(buildSummary());
       window.location.href = `mailto:${cmsStore.shared.contactEmail}?subject=${subject}&body=${body}`;
-      showToast(currentLang === 'en' ? 'Opening email client...' : 'Membuka aplikasi email...');
+      showToast(currentLang === 'id' ? 'Membuka aplikasi email...' : 'Opening email client...');
     });
 
     document.getElementById('btn-wa').addEventListener('click', () => {
       const nama = document.getElementById('nama').value.trim();
       const pesan = pesanInput.value.trim();
       if (!nama || !pesan) {
-        showToast(currentLang === 'en' ? 'Please enter your name and project summary first.' : 'Isi Nama Lengkap dan Ringkasan Kebutuhan terlebih dahulu.');
+        showToast(currentLang === 'id' ? 'Isi Nama Lengkap dan Ringkasan Kebutuhan terlebih dahulu.' : 'Please enter your name and project summary first.');
         return;
       }
       const waNumber = (cmsStore.shared.contactWa || '').replace(/\D/g, '');
       const text = encodeURIComponent(buildSummary());
-      const url = waNumber ? `https://wa.me/${waNumber}?text=${text}` : `https://wa.me/?text=${text}`;
+      // Placeholder WhatsApp link ready to replace with official business number
+      const url = waNumber ? `https://wa.me/${waNumber}?text=${text}` : `https://wa.me/6280000000000?text=${text}`;
       window.open(url, '_blank', 'noopener,noreferrer');
-      showToast(currentLang === 'en' ? 'Opening WhatsApp...' : 'Membuka WhatsApp...');
+      showToast(currentLang === 'id' ? 'Membuka WhatsApp...' : 'Opening WhatsApp...');
     });
 
-    // Hidden Admin Login & Live CMS
+    // Hidden Admin Login & 4-Tab Live CMS
     const loginModal = document.getElementById('admin-login-modal');
     const loginForm = document.getElementById('admin-login-form');
     const loginError = document.getElementById('login-error');
@@ -1273,9 +1273,9 @@
         loginModal.classList.remove('flex');
         updateFloatingBar();
         openCmsDrawer();
-        showToast('Berhasil masuk ke Mode Admin.');
+        showToast('Signed in to Admin Mode.');
       } else {
-        loginError.textContent = 'Username atau password tidak sesuai.';
+        loginError.textContent = 'Invalid username or password.';
         loginError.classList.remove('hidden');
       }
     });
@@ -1284,7 +1284,7 @@
       localStorage.removeItem(SESSION_KEY);
       cmsOverlay.classList.add('hidden');
       updateFloatingBar();
-      showToast('Anda telah keluar dari Mode Admin.');
+      showToast('Signed out of Admin Mode.');
     }
 
     document.getElementById('btn-quick-logout').addEventListener('click', logoutAdmin);
@@ -1310,7 +1310,7 @@
     function openCmsDrawer() {
       const data = cmsStore[currentLang];
       const shared = cmsStore.shared;
-      document.getElementById('cms-editing-lang-hint').textContent = `Bahasa aktif yang diedit: ${currentLang.toUpperCase()} (ubah ID | EN di navbar untuk bahasa lain)`;
+      document.getElementById('cms-editing-lang-hint').textContent = `Editing language: ${currentLang.toUpperCase()} (toggle ID | EN in header for the other language)`;
       document.getElementById('edit-hero-eyebrow').value = data.heroEyebrow;
       document.getElementById('edit-hero-headline').value = data.heroHeadline;
       document.getElementById('edit-hero-subheadline').value = data.heroSubheadline;
@@ -1336,17 +1336,17 @@
         div.className = 'space-y-3 rounded-2xl border border-slate-200 bg-slate-50 p-4';
         div.innerHTML = `
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-slate-700">Paket #${idx + 1}</span>
-            <button type="button" data-remove="${idx}" class="btn-remove-pkg text-xs font-semibold text-rose-600 hover:underline">Hapus</button>
+            <span class="text-xs font-bold text-slate-700">Package #${idx + 1}</span>
+            <button type="button" data-remove="${idx}" class="btn-remove-pkg text-xs font-semibold text-rose-600 hover:underline">Remove</button>
           </div>
           <div class="grid gap-3 sm:grid-cols-2">
             <div>
-              <label class="block text-[11px] font-semibold text-slate-600">Kategori / Pilar</label>
+              <label class="block text-[11px] font-semibold text-slate-600">Category / Pillar</label>
               <select data-field="category" data-idx="${idx}" class="pkg-input mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs">
                 <option value="studio" ${pkg.category === 'studio' ? 'selected' : ''}>Juwan Studio</option>
                 <option value="lab" ${pkg.category === 'lab' ? 'selected' : ''}>Juwan Lab</option>
                 <option value="advisory" ${pkg.category === 'advisory' ? 'selected' : ''}>Advisory &amp; Infra</option>
-                <option value="terpadu" ${pkg.category === 'terpadu' ? 'selected' : ''}>Terpadu</option>
+                <option value="terpadu" ${pkg.category === 'terpadu' ? 'selected' : ''}>Integrated</option>
               </select>
             </div>
             <div>
@@ -1355,20 +1355,20 @@
             </div>
           </div>
           <div>
-            <label class="block text-[11px] font-semibold text-slate-600">Judul Paket</label>
+            <label class="block text-[11px] font-semibold text-slate-600">Title</label>
             <input data-field="title" data-idx="${idx}" type="text" value="${escapeHtml(pkg.title)}" class="pkg-input mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs" />
           </div>
           <div>
-            <label class="block text-[11px] font-semibold text-slate-600">Deskripsi</label>
+            <label class="block text-[11px] font-semibold text-slate-600">Description</label>
             <textarea data-field="description" data-idx="${idx}" rows="2" class="pkg-input mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs">${escapeHtml(pkg.description)}</textarea>
           </div>
           <div>
-            <label class="block text-[11px] font-semibold text-slate-600">Deliverables (1 poin per baris)</label>
+            <label class="block text-[11px] font-semibold text-slate-600">Deliverables (1 item per line)</label>
             <textarea data-field="bullets" data-idx="${idx}" rows="3" class="pkg-input mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs">${escapeHtml((pkg.bullets || []).join('\n'))}</textarea>
           </div>
           <div>
-            <label class="block text-[11px] font-semibold text-slate-600">Label Tombol</label>
-            <input data-field="cta" data-idx="${idx}" type="text" value="${escapeHtml(pkg.cta || 'Pilih')}" class="pkg-input mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs" />
+            <label class="block text-[11px] font-semibold text-slate-600">Button Label</label>
+            <input data-field="cta" data-idx="${idx}" type="text" value="${escapeHtml(pkg.cta || 'Select')}" class="pkg-input mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs" />
           </div>
         `;
         container.appendChild(div);
@@ -1398,11 +1398,11 @@
       draftPackages.push({
         id: 'pkg-' + Date.now(),
         category: 'studio',
-        badge: 'Layanan Baru',
-        title: 'Paket Layanan Baru',
-        description: 'Deskripsi singkat layanan.',
+        badge: 'New Pillar',
+        title: 'New Service Package',
+        description: 'Concise package description.',
         bullets: ['Deliverable 1', 'Deliverable 2'],
-        cta: 'Pilih Paket',
+        cta: 'Select Package',
         highlight: false
       });
       renderPackagesEditor();
@@ -1427,7 +1427,7 @@
       localStorage.setItem(CMS_KEY, JSON.stringify(cmsStore));
       renderAll();
       cmsOverlay.classList.add('hidden');
-      showToast('Perubahan konten berhasil disimpan.');
+      showToast('Content changes saved.');
     });
 
     document.getElementById('btn-save-credentials').addEventListener('click', () => {
@@ -1439,7 +1439,7 @@
         password: newPass ? newPass : current.password
       }));
       document.getElementById('edit-admin-pass').value = '';
-      showToast('Kredensial admin berhasil diperbarui.');
+      showToast('Admin credentials updated.');
     });
 
     document.getElementById('btn-export-json').addEventListener('click', () => {
@@ -1447,10 +1447,10 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = 'juwantech-bilingual-cms-backup.json';
+      a.download = 'juwantech-cms-backup.json';
       a.click();
       URL.revokeObjectURL(url);
-      showToast('Backup JSON berhasil diunduh.');
+      showToast('JSON backup exported.');
     });
 
     document.getElementById('input-import-json').addEventListener('change', (e) => {
@@ -1462,15 +1462,15 @@
           const parsed = JSON.parse(reader.result);
           cmsStore = {
             shared: Object.assign({}, DEFAULT_CMS.shared, parsed.shared || {}),
-            id: Object.assign({}, DEFAULT_CMS.id, parsed.id || {}),
-            en: Object.assign({}, DEFAULT_CMS.en, parsed.en || {})
+            en: Object.assign({}, DEFAULT_CMS.en, parsed.en || {}),
+            id: Object.assign({}, DEFAULT_CMS.id, parsed.id || {})
           };
           localStorage.setItem(CMS_KEY, JSON.stringify(cmsStore));
           renderAll();
           openCmsDrawer();
-          showToast('Backup JSON berhasil diimpor.');
+          showToast('JSON backup imported.');
         } catch (err) {
-          showToast('Format file JSON tidak valid.');
+          showToast('Invalid JSON backup file.');
         }
       };
       reader.readAsText(file);
@@ -1482,7 +1482,7 @@
       cmsStore = JSON.parse(JSON.stringify(DEFAULT_CMS));
       renderAll();
       openCmsDrawer();
-      showToast('Konten dikembalikan ke pengaturan awal.');
+      showToast('Content reset to defaults.');
     });
 
     // Init
