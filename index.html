@@ -270,68 +270,125 @@
           </div>
         </div>
       </div>
+
+      <!-- NEW: Dedicated Leadership / Founder Section -->
+      <div id="leadership" class="mt-12 rounded-2xl border border-slate-700/80 bg-slate-900/95 p-6 text-white shadow-xl sm:p-8 lg:p-10">
+        <div class="flex flex-col items-center gap-7 md:flex-row md:items-center md:gap-9">
+          <!-- Portrait Frame with Batik (Default) / Suit Toggle & Inline Batik Fallback -->
+          <div class="flex shrink-0 flex-col items-center gap-3">
+            <div class="relative aspect-[4/5] w-44 overflow-hidden rounded-2xl border-2 border-teal-400/40 bg-slate-950 shadow-lg sm:w-48">
+              <img
+                id="director-portrait-img"
+                src="./assets/director-batik.jpg"
+                alt="Purwanto, S.Kom., M.Kom. — Founder &amp; Director of PT Juwan Kreasi Teknologi"
+                class="h-full w-full object-cover object-top"
+              />
+              <div id="director-portrait-fallback" class="hidden h-full w-full flex-col items-center justify-between bg-gradient-to-b from-slate-800 via-[#0F172A] to-teal-950 p-4 text-center">
+                <svg class="mx-auto h-36 w-36" viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Batik formal portrait fallback">
+                  <defs>
+                    <linearGradient id="batikGrad" x1="20" y1="90" x2="140" y2="180" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#1D4ED8" />
+                      <stop offset="100%" stop-color="#0D9488" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="80" cy="54" r="28" fill="#E2E8F0" fill-opacity="0.14" stroke="#5EEAD4" stroke-width="2" />
+                  <path d="M56 48C58 34 70 26 82 26C95 26 105 35 104 50" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" />
+                  <rect x="57" y="47" width="19" height="13" rx="3" stroke="#F8FAFC" stroke-width="2" />
+                  <rect x="84" y="47" width="19" height="13" rx="3" stroke="#F8FAFC" stroke-width="2" />
+                  <line x1="76" y1="53" x2="84" y2="53" stroke="#F8FAFC" stroke-width="2" />
+                  <path d="M24 174C28 124 50 100 80 100C110 100 132 124 136 174H24Z" fill="url(#batikGrad)" />
+                  <path d="M46 174L68 118M76 174L94 114M104 174L118 128" stroke="#FDE68A" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="80" cy="142" r="10" stroke="#FDE68A" stroke-opacity="0.45" stroke-width="1.5" />
+                </svg>
+                <span class="text-[10px] font-semibold uppercase tracking-widest text-teal-300">PW • Batik Fallback</span>
+              </div>
+            </div>
+
+            <div class="inline-flex rounded-xl border border-white/15 bg-slate-950/90 p-1" role="group" aria-label="Director photo attire toggle">
+              <button type="button" data-attire-btn="batik" class="attire-btn rounded-lg bg-gradient-to-r from-[#1D4ED8] to-[#0D9488] px-3 py-1 text-[11px] font-bold text-white transition">Batik</button>
+              <button type="button" data-attire-btn="suit" class="attire-btn rounded-lg px-3 py-1 text-[11px] font-bold text-slate-300 transition hover:text-white">Suit</button>
+            </div>
+          </div>
+
+          <!-- Founder Bio & Message -->
+          <div class="flex-1 text-center md:text-left">
+            <span data-i18n="founder_eyebrow" class="inline-flex rounded-full border border-teal-400/30 bg-teal-500/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-wider text-teal-300">
+              Leadership &amp; Founder's Note
+            </span>
+            <h3 class="mt-3 font-display text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+              Purwanto, S.Kom., M.Kom.
+            </h3>
+            <p data-i18n="founder_role_full" class="mt-1 text-sm font-semibold text-blue-300">
+              Founder &amp; Director — PT Juwan Kreasi Teknologi
+            </p>
+            <p data-i18n="founder_note" class="mt-4 max-w-3xl text-sm leading-relaxed text-slate-300 sm:text-base">
+              Combining cross-disciplinary expertise in Information Systems, Informatics Engineering, Visual Communication Design, Motion, and IT Governance &amp; Security, I founded JuwanTech to help businesses, institutions, and communities bridge sharp creative storytelling with reliable, secure digital systems.
+            </p>
+            <div class="mt-5 flex flex-wrap items-center justify-center gap-2 md:justify-start">
+              <span class="rounded-full border border-white/10 bg-slate-800/80 px-3 py-1 text-xs font-medium text-slate-300">Information Systems</span>
+              <span class="rounded-full border border-white/10 bg-slate-800/80 px-3 py-1 text-xs font-medium text-slate-300">Informatics Engineering</span>
+              <span class="rounded-full border border-white/10 bg-slate-800/80 px-3 py-1 text-xs font-medium text-slate-300">Visual Design &amp; Motion</span>
+              <span class="rounded-full border border-teal-400/25 bg-teal-500/10 px-3 py-1 text-xs font-medium text-teal-300">IT Governance &amp; Security</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- =========================================================
-       4. 3-PILLAR ECOSYSTEM & PACKAGES (INTERACTIVE FILTERS)
+       4. 3-PILLAR ECOSYSTEM & INTERACTIVE SERVICE PACKAGES
   ========================================================== -->
-  <section id="packages" class="py-20 lg:py-24">
+  <section id="packages" class="border-b border-slate-200 bg-[#F8FAFC] py-20 lg:py-24">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <div class="text-center">
-        <span data-i18n="svc_eyebrow" class="inline-flex rounded-full bg-teal-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0D9488]">Service Ecosystem</span>
-        <h2 data-i18n="svc_title" class="mt-3 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-          3 Competency Pillars &amp; Integrated Package
-        </h2>
-        <p data-i18n="svc_sub" class="mx-auto mt-3 max-w-2xl text-sm text-slate-600 sm:text-base"></p>
+      <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div>
+          <span data-i18n="svc_eyebrow" class="inline-flex rounded-full bg-teal-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0D9488]">Service Ecosystem</span>
+          <h2 data-i18n="svc_title" class="mt-3 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">3 Competency Pillars &amp; Integrated Package</h2>
+          <p data-i18n="svc_sub" class="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base"></p>
+        </div>
 
-        <!-- Interactive Filter Tabs -->
-        <div class="mt-8 inline-flex flex-wrap justify-center gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-sm">
-          <button type="button" data-filter="all" data-i18n="filter_all" class="filter-btn rounded-xl bg-[#0F172A] px-4 py-2 text-xs font-semibold text-white transition sm:text-sm">All</button>
-          <button type="button" data-filter="studio" data-i18n="filter_studio" class="filter-btn rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 sm:text-sm">Juwan Studio</button>
-          <button type="button" data-filter="lab" data-i18n="filter_lab" class="filter-btn rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 sm:text-sm">Juwan Lab</button>
-          <button type="button" data-filter="advisory" data-i18n="filter_advisory" class="filter-btn rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 sm:text-sm">Advisory &amp; Infra</button>
-          <button type="button" data-filter="terpadu" data-i18n="filter_integrated" class="filter-btn rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 sm:text-sm">Integrated</button>
+        <div class="flex flex-wrap gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-sm" role="tablist" aria-label="Service pillar filter">
+          <button type="button" data-filter="all" data-i18n="filter_all" class="filter-btn rounded-xl bg-[#0F172A] px-3.5 py-2 text-xs font-semibold text-white transition">All</button>
+          <button type="button" data-filter="studio" data-i18n="filter_studio" class="filter-btn rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100">Juwan Studio</button>
+          <button type="button" data-filter="lab" data-i18n="filter_lab" class="filter-btn rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100">Juwan Lab</button>
+          <button type="button" data-filter="advisory" data-i18n="filter_advisory" class="filter-btn rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100">Advisory &amp; Infra</button>
+          <button type="button" data-filter="terpadu" data-i18n="filter_integrated" class="filter-btn rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-600 transition hover:bg-slate-100">Integrated</button>
         </div>
       </div>
 
-      <div id="packages-grid" class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4"></div>
+      <div id="packages-grid" class="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4"></div>
 
-      <!-- Scope & UMK Governance Note -->
-      <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-5 text-xs leading-relaxed text-slate-600 sm:text-sm">
-        <p class="font-semibold text-slate-900" data-i18n="scope_note_title">Scope &amp; UMK Governance Note:</p>
-        <p class="mt-1" data-i18n="scope_note_body"></p>
+      <div class="mt-8 rounded-2xl border border-blue-200/80 bg-blue-50/70 p-4 text-xs leading-relaxed text-slate-700 sm:text-sm">
+        <strong data-i18n="scope_note_title" class="text-[#1D4ED8]">Scope &amp; UMK Governance Note:</strong>
+        <span data-i18n="scope_note_body"></span>
       </div>
     </div>
   </section>
 
   <!-- =========================================================
-       5. KBLI MAPPING TABLE
+       5. KBLI 74100 MAPPING TABLE
   ========================================================== -->
-  <section id="kbli" class="border-y border-slate-200 bg-white py-20 lg:py-24">
+  <section id="kbli" class="border-b border-slate-200 bg-white py-20 lg:py-24">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
         <span data-i18n="kbli_eyebrow" class="inline-flex rounded-full bg-blue-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Legality &amp; KBLI</span>
-        <h2 data-i18n="kbli_title" class="mt-3 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-          Business Field Mapping (OSS RBA)
-        </h2>
+        <h2 data-i18n="kbli_title" class="mt-3 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Business Field Mapping (OSS RBA)</h2>
         <p data-i18n="kbli_sub" class="mt-2 text-sm text-slate-600 sm:text-base"></p>
       </div>
 
-      <div class="mt-8 overflow-hidden rounded-3xl border border-slate-200 shadow-sm">
-        <div class="overflow-x-auto">
-          <table class="min-w-full divide-y divide-slate-200 text-left text-sm">
-            <thead class="bg-[#0F172A] text-white">
-              <tr>
-                <th data-i18n="th_status" class="px-5 py-4 font-display font-semibold">Status</th>
-                <th data-i18n="th_code" class="px-5 py-4 font-display font-semibold">KBLI Code</th>
-                <th data-i18n="th_field" class="px-5 py-4 font-display font-semibold">Activity Field</th>
-                <th data-i18n="th_scope" class="px-5 py-4 font-display font-semibold">Service Scope &amp; Notes</th>
-              </tr>
-            </thead>
-            <tbody id="kbli-tbody" class="divide-y divide-slate-200 bg-white"></tbody>
-          </table>
-        </div>
+      <div class="mt-8 overflow-x-auto rounded-3xl border border-slate-200 shadow-sm">
+        <table class="min-w-full divide-y divide-slate-200 text-left text-sm">
+          <thead class="bg-[#0F172A] text-xs font-semibold uppercase tracking-wider text-slate-200">
+            <tr>
+              <th data-i18n="th_status" class="px-5 py-4">Status</th>
+              <th data-i18n="th_code" class="px-5 py-4">KBLI Code</th>
+              <th data-i18n="th_field" class="px-5 py-4">Activity Field</th>
+              <th data-i18n="th_scope" class="px-5 py-4">Service Scope &amp; Notes</th>
+            </tr>
+          </thead>
+          <tbody id="kbli-tbody" class="divide-y divide-slate-200 bg-white"></tbody>
+        </table>
       </div>
     </div>
   </section>
@@ -366,7 +423,7 @@
               </span>
               <div>
                 <p data-i18n="label_email" class="text-xs font-semibold uppercase tracking-wide text-slate-500">Official Email</p>
-                <a id="cms-contact-email" href="mailto:pungpurwanto@gmail.com" class="mt-0.5 block text-sm font-semibold text-[#1D4ED8] hover:underline">pungpurwanto@gmail.com</a>
+                <a id="cms-contact-email" href="mailto:pungpurwanto3@gmail.com" class="mt-0.5 block text-sm font-semibold text-[#1D4ED8] hover:underline">pungpurwanto3@gmail.com</a>
               </div>
             </div>
           </div>
@@ -440,7 +497,7 @@
           <ul class="mt-3 space-y-2 text-sm text-slate-400">
             <li>Main KBLI 74100</li>
             <li>Juwan Studio &bull; Juwan Lab &bull; Advisory</li>
-            <li><a id="cms-footer-email" href="mailto:pungpurwanto@gmail.com" class="text-teal-300 hover:underline">pungpurwanto@gmail.com</a></li>
+            <li><a id="cms-footer-email" href="mailto:pungpurwanto3@gmail.com" class="text-teal-300 hover:underline">pungpurwanto3@gmail.com</a></li>
           </ul>
         </div>
       </div>
@@ -615,16 +672,7 @@
           </div>
 
           <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-rose-200 bg-rose-50/70 p-4">
-      <div class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-slate-800 pt-6 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
-        <p class="inline-flex flex-wrap items-center justify-center gap-2 sm:justify-start">
-          <span>&copy; 2026 Purwanto. All Rights Reserved. | Version 1.0 &bull; PT Juwan Kreasi Teknologi (JuwanTech)</span>
-          <!-- Subtle Hidden Admin Trigger (Click lock icon or press Ctrl+Shift+A) -->
-          <button id="hidden-admin-trigger" type="button" title="Admin" aria-label="Admin Access" class="inline-flex items-center text-slate-700 transition-colors hover:text-slate-500 focus:outline-none">
-            <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
-          </button>
-        </p>
-        <p>Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kab. Bekasi</p>
-      </div>
+            <h4 class="font-display text-sm font-bold text-rose-900">Reset &amp; Session</h4>
             <div class="flex gap-2">
               <button id="btn-reset-cms" type="button" class="rounded-xl border border-rose-300 bg-white px-3.5 py-2 text-xs font-semibold text-rose-700 transition hover:bg-rose-100">Reset Default</button>
               <button id="btn-cms-logout" type="button" class="rounded-xl bg-rose-600 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-rose-700">Logout</button>
@@ -674,6 +722,9 @@
         about_eyebrow: 'Company Profile',
         about_title: 'Uniting Visual Creativity with System Reliability',
         director_role: 'Founder / Sole Director • PT Juwan Kreasi Teknologi',
+        founder_eyebrow: "Leadership & Founder's Note",
+        founder_role_full: 'Founder & Director — PT Juwan Kreasi Teknologi',
+        founder_note: 'Combining cross-disciplinary expertise in Information Systems, Informatics Engineering, Visual Communication Design, Motion, and IT Governance & Security, I founded JuwanTech to help businesses, institutions, and communities bridge sharp creative storytelling with reliable, secure digital systems.',
         vision_title: 'Our Vision',
         mission_title: 'Our Mission',
         svc_eyebrow: 'Service Ecosystem',
@@ -737,6 +788,9 @@
         about_eyebrow: 'Profil Perusahaan',
         about_title: 'Menyatukan Kreativitas Visual dengan Keandalan Sistem',
         director_role: 'Pendiri / Direktur Tunggal • PT Juwan Kreasi Teknologi',
+        founder_eyebrow: 'Kepemimpinan & Pesan Pendiri',
+        founder_role_full: 'Pendiri & Direktur — PT Juwan Kreasi Teknologi',
+        founder_note: 'Dengan memadukan keahlian lintas disiplin di bidang Sistem Informasi, Teknik Informatika, Desain Komunikasi Visual, Motion, serta Tata Kelola & Keamanan TI, saya mendirikan JuwanTech untuk membantu pelaku usaha, lembaga, dan masyarakat menjembatani komunikasi visual yang tajam dengan sistem digital yang andal dan aman.',
         vision_title: 'Visi Kami',
         mission_title: 'Misi Kami',
         svc_eyebrow: 'Ekosistem Layanan',
@@ -802,7 +856,7 @@
     const DEFAULT_CMS = {
       shared: {
         contactWa: '',
-        contactEmail: 'pungpurwanto@gmail.com',
+        contactEmail: 'pungpurwanto3@gmail.com',
         contactAddress: 'Perum Telaga Murni Blok E, RT 07 RW 08, Cikarang Barat, Kabupaten Bekasi, Jawa Barat'
       },
       en: {
@@ -953,7 +1007,40 @@
     let currentLang = savedLang === 'id' ? 'id' : 'en';
     let cmsStore = getCmsData();
     let currentFilter = 'all';
+    let currentAttire = 'batik';
     let draftPackages = [];
+
+    const DIRECTOR_PHOTOS = {
+      batik: './assets/director-batik.jpg',
+      suit: './assets/director-suit.jpg'
+    };
+
+    const directorImg = document.getElementById('director-portrait-img');
+    const directorFallback = document.getElementById('director-portrait-fallback');
+
+    function applyDirectorPhoto(attire) {
+      currentAttire = attire === 'suit' ? 'suit' : 'batik';
+      document.querySelectorAll('.attire-btn').forEach((btn) => {
+        const active = btn.dataset.attireBtn === currentAttire;
+        btn.className = active
+          ? 'attire-btn rounded-lg bg-gradient-to-r from-[#1D4ED8] to-[#0D9488] px-3 py-1 text-[11px] font-bold text-white transition'
+          : 'attire-btn rounded-lg px-3 py-1 text-[11px] font-bold text-slate-300 transition hover:text-white';
+      });
+      directorFallback.classList.add('hidden');
+      directorFallback.classList.remove('flex');
+      directorImg.classList.remove('hidden');
+      directorImg.src = DIRECTOR_PHOTOS[currentAttire];
+    }
+
+    directorImg.addEventListener('error', () => {
+      directorImg.classList.add('hidden');
+      directorFallback.classList.remove('hidden');
+      directorFallback.classList.add('flex');
+    });
+
+    document.querySelectorAll('.attire-btn').forEach((btn) => {
+      btn.addEventListener('click', () => applyDirectorPhoto(btn.dataset.attireBtn));
+    });
 
     // Mobile Menu
     const mobileBtn = document.getElementById('mobile-menu-btn');
@@ -1519,6 +1606,7 @@
     });
 
     // Init
+    applyDirectorPhoto('batik');
     renderAll();
     updateFloatingBar();
   </script>
